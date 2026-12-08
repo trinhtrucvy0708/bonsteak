@@ -13,7 +13,8 @@
 <meta property="og:url" content="https://bonsteak.com">
 <link rel="canonical" href="https://bonsteak.com/">
 <link rel="icon" href="assets/logo-color.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="assets/space-video-poster.jpg">
+<link rel="preload" as="image" href="assets/hero-desktop-poster.jpg" media="(min-width:601px)">
+<link rel="preload" as="image" href="assets/hero-mobile-poster.jpg" media="(max-width:600px)">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Restaurant","name":"BON · Steak on Stone","url":"https://bonsteak.com",
 "telephone":"+84906686170","servesCuisine":"Steak","priceRange":"99.000đ – 249.000đ","openingHours":"Mo-Su 10:00-02:00",
@@ -95,14 +96,14 @@ header.scrolled{box-shadow:0 1px 0 var(--line),0 8px 24px -16px rgba(29,26,23,.2
 .nav .call{min-height:34px;padding:0 14px;font-size:.875rem}
 
 /* Language menu: a popover that grows out of its trigger */
-.lang{position:relative}
+.lang{position:relative;z-index:5}
 .lang-btn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 10px 0 8px;border-radius:999px;font-size:.8125rem;font-weight:600;color:var(--ink2);transition:background-color .15s,transform 100ms}
 .lang-btn:hover,.lang-btn[aria-expanded=true]{background:rgba(29,26,23,.07);color:var(--ink)}
 .lang-btn:active{transform:scale(.96)}
 .flag{width:22px;height:15px;border-radius:3px;overflow:hidden;flex-shrink:0;box-shadow:0 0 0 .5px rgba(0,0,0,.18)}
 .flag svg{width:100%;height:100%;display:block}
-.lang-menu{position:absolute;right:0;top:calc(100% + 8px);min-width:190px;padding:6px;border-radius:16px;list-style:none;
-  background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(30px) saturate(180%);backdrop-filter:blur(30px) saturate(180%);
+.lang-menu{position:absolute;z-index:60;right:0;top:calc(100% + 8px);min-width:190px;padding:6px;border-radius:16px;list-style:none;
+  background:rgba(255,255,255,.97);-webkit-backdrop-filter:blur(30px) saturate(180%);backdrop-filter:blur(30px) saturate(180%);
   box-shadow:0 0 0 .5px rgba(0,0,0,.12),0 18px 50px -12px rgba(29,26,23,.35);
   transform-origin:calc(100% - 30px) -8px;opacity:0;visibility:hidden}
 .lang-menu button{width:100%;display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;font-size:.9375rem;text-align:left}
@@ -134,14 +135,7 @@ section{padding:120px 0}
   margin-top:calc(-1 * var(--hdr,52px));padding:calc(var(--hdr,52px) + 40px) 0 56px;min-height:100vh;min-height:100svh;display:flex;align-items:center}
 .hero-bg{position:absolute;inset:0;z-index:-1}
 .hero-bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;display:block}
-/* Desktop: the phone-shot video stays near its real size (sharp) on the right; the same video,
-   heavily blurred, fills the rest of the screen so it still reads edge to edge, with no frame. */
-.hero-bg video.fill{display:none}
-@media (min-width:821px){
-  .hero-bg video.fill{display:block;filter:blur(36px) saturate(1.25) brightness(.62);transform:scale(1.2)}
-  .hero-bg video.main{left:auto;right:max(0px,calc((100vw - 1240px) / 2));width:auto;aspect-ratio:9/16;object-fit:cover;
-    -webkit-mask:linear-gradient(90deg,transparent 0,#000 16%,#000 84%,transparent 100%);mask:linear-gradient(90deg,transparent 0,#000 16%,#000 84%,transparent 100%)}
-}
+
 /* Scrim: dark where the words sit, clear where the food is; fades into the next section */
 .hero-bg::after{content:"";position:absolute;inset:0;pointer-events:none;
   background:linear-gradient(90deg,rgba(12,9,7,.82) 0%,rgba(12,9,7,.55) 34%,rgba(12,9,7,.08) 64%,rgba(12,9,7,0) 100%),
@@ -457,7 +451,7 @@ footer a{color:var(--dark-ink)}
   #space{padding:84px 0}
 }
 @media (max-width:1060px){
-  .subnav{display:block;border-top:1px solid var(--line)}
+  .subnav{display:block;position:relative;z-index:1;border-top:1px solid var(--line)}
   .subnav ul{display:flex;gap:4px;list-style:none;overflow-x:auto;scrollbar-width:none;padding:6px 16px;-webkit-mask:linear-gradient(90deg,#000 88%,transparent);mask:linear-gradient(90deg,#000 88%,transparent)}
   .subnav ul::-webkit-scrollbar{display:none}
   .subnav a{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:999px;font-size:.875rem;font-weight:500;color:var(--ink2);white-space:nowrap}
@@ -572,11 +566,13 @@ footer a{color:var(--dark-ink)}
 <main>
 <!-- 1. SEASONAL — sửa món theo mùa ở đây (xem file bàn giao) -->
 <section id="new" class="on-dark vid">
-  <!-- Video nền đầu trang: assets/space-video.mp4 (+ ảnh bìa space-video-poster.jpg). Video ngang 1920×1080 sẽ nét nhất trên máy tính;
-       video dọc vẫn dùng được (máy tính sẽ cắt bớt trên/dưới). Tự chạy không tiếng, khách bấm loa để nghe. -->
+  <!-- Video nền đầu trang: máy tính và tablet dùng assets/hero-desktop.mp4 (video khai trương, ngang 1920×1080), điện thoại dùng assets/hero-mobile.mp4 (video dọc, 720×1280),
+       mỗi bản kèm ảnh bìa *-poster.jpg. Đổi video: thay file cùng tên (nên dưới 12 MB cho bản ngang, 6 MB cho bản dọc). -->
   <div class="hero-bg">
-    <video class="fill" muted loop playsinline webkit-playsinline disablepictureinpicture preload="none" poster="assets/space-video-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/space-video.mp4" type="video/mp4"></video>
-    <video class="main" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto" poster="assets/space-video-poster.jpg" aria-label="Video bữa steak đá nóng tại BON"><source src="assets/space-video.mp4" type="video/mp4"></video>
+    <video class="main" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto"
+      data-desktop="assets/hero-desktop.mp4" data-desktop-poster="assets/hero-desktop-poster.jpg"
+      data-mobile="assets/hero-mobile.mp4" data-mobile-poster="assets/hero-mobile-poster.jpg"
+      aria-label="Video khai trương BON Steak tại 170 Cống Quỳnh"></video>
   </div>
   <div class="wrap nd-grid">
     <div class="nd-copy">
@@ -850,25 +846,6 @@ footer a{color:var(--dark-ink)}
     </div>
     <p class="sauce-note"><span data-i18n="sauce_extra">Thêm sốt: <b>20.000đ / phần</b></span> <span class="usd" data-vnd="20000"></span></p>
 
-    <div class="done rv">
-      <div class="slice" aria-hidden="true"><div></div></div>
-      <div>
-        <h3 data-i18n="dn_title">Bạn thích chín tới đâu?</h3>
-        <div class="readout" aria-hidden="true"><b id="dn-en">MEDIUM RARE</b><span id="dn-local">Tái chín</span></div>
-        <div class="hint" data-i18n="dn_hint">Kéo nút để xem từng độ chín</div>
-        <div class="dn" id="dn">
-          <div class="dn-track"></div>
-          <div class="dn-knob" role="slider" tabindex="0" aria-valuemin="1" aria-valuemax="6" aria-valuenow="3" aria-label="Doneness"></div>
-        </div>
-        <ul class="dn-ticks">
-          <li><b>BLUE</b><span data-i18n="d1">Tái sống</span></li>
-          <li><b>RARE</b><span data-i18n="d2">Tái</span></li>
-          <li><b>MEDIUM RARE</b><span data-i18n="d3">Tái chín</span></li>
-          <li><b>MEDIUM</b><span data-i18n="d4">Chín vừa</span></li>
-          <li><b>MEDIUM WELL</b><span data-i18n="d5">Chín tới</span></li>
-          <li><b>WELL DONE</b><span data-i18n="d6">Chín kỹ</span></li>
-        </ul>
-      </div>
     </div>
   </div>
 </section>
@@ -1325,6 +1302,12 @@ const reviewCar = makeCarousel(document.getElementById('rv-car'), document.query
 })();
 
 /* ================= Videos: play muted while on screen, sound on request ================= */
+// Hero: pick the landscape file for desktop, the vertical crop for phones (smaller download, fills the screen).
+document.querySelectorAll('video[data-desktop]').forEach(v => {
+  const desk = matchMedia('(min-width:601px)').matches;   // tablets and desktops: landscape opening video; phones: vertical clip
+  v.poster = desk ? v.dataset.desktopPoster : v.dataset.mobilePoster;
+  v.src = desk ? v.dataset.desktop : v.dataset.mobile;
+});
 document.querySelectorAll('.vid').forEach(fig => {
   const v = fig.querySelector('video.main') || fig.querySelector('video'), fill = fig.querySelector('video.fill'), snd = fig.querySelector('.snd'), play = fig.querySelector('.play');
   // The hero video is a muted, ambient loop and the owner wants it to start on its own, so it autoplays
@@ -1477,68 +1460,6 @@ document.querySelectorAll('.vid').forEach(fig => {
   addEventListener('resize', () => { if (lb.classList.contains('open')) { const t = list[i].querySelector('img'); place(img.src, t.alt); draw(); } });
 })();
 
-/* ================= Doneness slider ================= */
-(function () {
-  const COLORS = ['#8e0f2a', '#b3172b', '#c8402f', '#b8613e', '#8a5a3c', '#5a3a26'];
-  const root = document.getElementById('dn'), knob = root.querySelector('.dn-knob');
-  const ticks = [...document.querySelectorAll('.dn-ticks li')], done = document.querySelector('.done');
-  const en = document.getElementById('dn-en'), local = document.getElementById('dn-local');
-  let W = 0, stop = 2, lastStop = 2;
-  const hex = h => [1, 3, 5].map(i => parseInt(h.substr(i, 2), 16));
-  const mix = (a, b, t) => { const A = hex(a), B = hex(b); return `rgb(${A.map((v, i) => Math.round(v + (B[i] - v) * t)).join(',')})`; };
-  const pos = i => i * W / 5;
-  function show(i) {
-    ticks.forEach((t, k) => t.classList.toggle('on', k === i));
-    en.textContent = ticks[i].querySelector('b').textContent;
-    local.textContent = ticks[i].querySelector('span').textContent;
-    knob.setAttribute('aria-valuenow', i + 1);
-    knob.setAttribute('aria-valuetext', `${en.textContent} — ${local.textContent}`);
-  }
-  const render = x => {
-    knob.style.transform = `translate3d(${x}px,0,0)`;
-    const f = Math.max(0, Math.min(5, W ? x / (W / 5) : stop)), i = Math.floor(Math.min(f, 4.999));
-    done.style.setProperty('--dc', mix(COLORS[i], COLORS[Math.min(5, i + 1)], f - i)); // colour follows the finger continuously
-    const s = Math.round(f);
-    if (s !== lastStop) { lastStop = s; show(s); if (st && navigator.vibrate) try { navigator.vibrate(6); } catch (e) {} }
-  };
-  const sp = new Spring(0, render, {eps: 0.2});
-  const layout = () => { W = root.clientWidth; sp.jump(pos(stop)); };
-  const commit = (i, v = 0) => { stop = Math.max(0, Math.min(5, i)); sp.to(pos(stop), {velocity: v, damping: Math.abs(v) > 300 ? 0.8 : 1, response: 0.3}); };
-  const tr = tracker(); let st = null;
-  root.addEventListener('pointerdown', e => {
-    if (e.button !== 0) return;
-    e.preventDefault(); sp.stop(); root.setPointerCapture(e.pointerId); root.classList.add('dragging');
-    const left = root.getBoundingClientRect().left;
-    const onKnob = e.target === knob;
-    // On the knob: keep the offset where it was grabbed. On the track: glide to the tapped stop,
-    // and if the finger then moves, pick the knob up under the finger.
-    st = {id: e.pointerId, left, x0: e.clientX, follow: onKnob, grab: onKnob ? (e.clientX - left) - sp.v : 0};
-    if (!onKnob) commit(nearest([0, 1, 2, 3, 4, 5].map(pos), e.clientX - left));
-    tr.reset(e.clientX); knob.focus({preventScroll: true});
-  });
-  root.addEventListener('pointermove', e => {
-    if (!st || e.pointerId !== st.id) return;
-    if (!st.follow) { if (Math.abs(e.clientX - st.x0) < 6) return; st.follow = true; sp.stop(); }
-    const raw = e.clientX - st.left - st.grab;
-    const x = raw < 0 ? -rubberband(-raw, W, 0.35) : raw > W ? W + rubberband(raw - W, W, 0.35) : raw;
-    sp.jump(x); tr.add(e.clientX);
-  });
-  const end = e => {
-    if (!st || e.pointerId !== st.id) return;
-    const v = st.follow ? tr.velocity() : 0; st = null; root.classList.remove('dragging');
-    commit(nearest([0, 1, 2, 3, 4, 5].map(pos), sp.v + project(v, 0.99)), v);
-  };
-  root.addEventListener('pointerup', end); root.addEventListener('pointercancel', end);
-  ticks.forEach((t, i) => t.addEventListener('click', () => commit(i)));
-  knob.addEventListener('keydown', e => {
-    const m = {ArrowLeft: -1, ArrowDown: -1, ArrowRight: 1, ArrowUp: 1}[e.key];
-    if (m) { e.preventDefault(); commit(stop + m); }
-    if (e.key === 'Home') { e.preventDefault(); commit(0); }
-    if (e.key === 'End') { e.preventDefault(); commit(5); }
-  });
-  onLangChange.push(() => show(lastStop));
-  addEventListener('resize', layout); layout(); show(stop);
-})();
 
 /* ================= USD reference prices =================
    Đổi tỉ giá ở đây khi cần (1 USD = bao nhiêu đồng) và ngày lấy tỉ giá. */
