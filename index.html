@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#fbfaf7">
 <title>BON · Steak on Stone — Bò & cá hồi nướng đá | 170 Cống Quỳnh, Q.1</title>
 <meta name="description" content="BON Steak on Stone – bò Mỹ, bò Úc và cá hồi nướng trên đá nóng ngay tại bàn. Steak từ 99.000đ. Mở cửa 10h – 2h mỗi ngày. 170 Cống Quỳnh, P. Bến Thành, Q.1. Hotline 0906 686 170.">
 <meta property="og:title" content="BON · Steak on Stone">
@@ -12,529 +13,954 @@
 <meta property="og:url" content="https://bonsteak.com">
 <link rel="canonical" href="https://bonsteak.com/">
 <link rel="icon" href="assets/logo-color.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;500;600&family=Noto+Sans+KR:wght@500;800&family=Noto+Sans+SC:wght@500;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/space-video-poster.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Restaurant","name":"BON · Steak on Stone","url":"https://bonsteak.com",
 "telephone":"+84906686170","servesCuisine":"Steak","priceRange":"99.000đ – 249.000đ","openingHours":"Mo-Su 10:00-02:00",
 "image":"https://bonsteak.com/assets/hero-steak.jpg","sameAs":["https://www.facebook.com/profile.php?id=61596245261154","https://www.tiktok.com/@bongbanbo170"],
 "address":{"@type":"PostalAddress","streetAddress":"170 Cống Quỳnh, P. Bến Thành, Q.1","addressLocality":"TP. Hồ Chí Minh","addressCountry":"VN"}}
 </script>
+<script>document.documentElement.classList.add('js')</script>
 <style>
-  :root{
-    --red:#e81700; --red-dk:#7a0c05; --brown:#351500; --cream:#fff0db; --cream2:#fbe3c3;
-    --pine:#0f3d2a; --gold:#f2c14e; --text:#351500; --muted:#7a5a44;
-    --display:"Baloo 2",system-ui,sans-serif; --body:"Be Vietnam Pro",system-ui,sans-serif;
-  }
-  html[lang=ko]{--display:"Noto Sans KR","Baloo 2",sans-serif;--body:"Noto Sans KR",system-ui,sans-serif}
-  html[lang=zh]{--display:"Noto Sans SC","Baloo 2",sans-serif;--body:"Noto Sans SC",system-ui,sans-serif}
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-  a,button{-webkit-tap-highlight-color:transparent}
-  /* Safari: keep rounded corners clipping while transformed */
-  .hero-img,.nd-photos .main,.nd-photos .side{isolation:isolate}
-  .card{isolation:isolate;-webkit-mask-image:-webkit-radial-gradient(white,black)}
-  body{font-family:var(--body);background:var(--cream);color:var(--text);line-height:1.6}
-  h1,h2,h3,.display{font-family:var(--display);font-weight:800;line-height:1.1}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%;height:auto}
-  .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
-  .tag{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
-       background:var(--red);color:#fff;padding:4px 12px;border-radius:999px}
-  .tag.ghost{background:transparent;border:2px solid currentColor;color:var(--red)}
-  .tag.gold{background:var(--gold);color:var(--brown)}
-  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:600;transition:transform .15s, box-shadow .15s;border:3px solid var(--brown)}
-  .btn:hover{transform:translateY(-2px);box-shadow:0 4px 0 var(--brown)}
-  .btn-red{background:var(--red);color:#fff}
-  .btn-cream{background:var(--cream);color:var(--brown)}
+/* ============================================================
+   BON · Steak on Stone — giao diện theo nguyên tắc Apple design
+   Màu thương hiệu giữ nguyên: đỏ BON #e81700, nâu, kem.
+   ============================================================ */
+:root{
+  --bg:#fbfaf7; --bg2:#f3efe8; --card:#fff;
+  --ink:#1d1a17; --ink2:#6f6760; --ink3:#9a918a; --line:rgba(29,26,23,.1);
+  --red:#e81700; --red-press:#c41400; --brown:#351500; --cream:#fff0db; --gold:#f2c14e;
+  --dark:#100c0a; --dark2:#1b1512; --dark-ink:#f5efe8; --dark-ink2:#b3a89f; --dark-line:rgba(255,255,255,.12);
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  --radius-l:28px; --radius-m:20px; --radius-s:14px;
+  --pad:max(20px, calc((100vw - 1160px) / 2 + 20px));
+  --nav-h:52px;
+}
+html[lang=ko]{--font:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+html[lang=zh]{--font:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 12px);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font:400 1.0625rem/1.55 var(--font);background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+a,button{-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid rgba(232,23,0,.55);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
 
-  header{position:-webkit-sticky;position:sticky;top:0;z-index:20;padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);background:var(--cream);border-bottom:3px solid var(--brown)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
-  .nav .brand img{height:40px;width:auto}
-  .nav ul{display:flex;gap:24px;list-style:none;font-weight:600;font-size:.92rem}
-  .nav ul a:hover{color:var(--red)}
-  .nav-right{display:flex;align-items:center;gap:12px}
-  .langs{display:flex;gap:6px}
-  .langs button{width:34px;height:24px;border-radius:5px;border:2px solid transparent;padding:0;cursor:pointer;overflow:hidden;background:none;opacity:.55;transition:.15s}
-  .langs button svg{width:100%;height:100%;display:block}
-  .langs button:hover{opacity:1}
-  .langs button.on{opacity:1;border-color:var(--brown);transform:scale(1.08)}
-  .nav .call{padding:9px 16px;font-size:.88rem}
+/* ---------- Typography: tracking & leading change with size ---------- */
+.display{font-size:clamp(3rem,8.4vw,6.4rem);line-height:1.02;letter-spacing:-.04em;font-weight:700}
+h2,.h2{font-size:clamp(2.25rem,5.2vw,3.9rem);line-height:1.06;letter-spacing:-.03em;font-weight:700}
+h3{font-size:1.5rem;line-height:1.18;letter-spacing:-.018em;font-weight:650}
+.lead{font-size:clamp(1.25rem,2.3vw,1.6rem);line-height:1.32;letter-spacing:-.012em;font-weight:600}
+.eyebrow{display:inline-block;font-size:.8125rem;line-height:1.3;letter-spacing:.02em;font-weight:600;color:var(--red)}
+.muted{color:var(--ink2)}
+h2 em,.display em{font-style:normal;color:var(--red)}
 
-  .newdish{background:radial-gradient(ellipse at 75% 40%,#1f5a3d 0%,var(--pine) 55%,#06200f 100%);color:var(--cream);position:relative;overflow:hidden}
-  .newdish::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.5) 1px,transparent 1.5px);background-size:46px 46px;opacity:.18;pointer-events:none}
-  .nd-grid{position:relative;display:grid;grid-template-columns:1fr 1.15fr;gap:44px;align-items:center;padding-top:56px;padding-bottom:64px}
-  .newdish h1{font-size:clamp(2.8rem,6.5vw,5rem);color:#fff;margin:16px 0 4px;font-family:"Baloo 2",sans-serif}
-  .newdish h1 em{font-style:normal;color:var(--gold)}
-  .newdish .sub{font-family:var(--display);font-size:clamp(1.3rem,2.6vw,1.8rem);font-weight:600;color:var(--cream2)}
-  .newdish p{margin:16px 0 22px;max-width:470px;opacity:.92}
-  .nd-list{list-style:none;display:grid;gap:8px;margin-bottom:26px}
-  .nd-list li{display:flex;gap:10px;align-items:flex-start}
-  .nd-list li::before{content:"✦";color:var(--gold)}
-  .price-badge{display:inline-flex;align-items:baseline;gap:8px;background:var(--red);color:#fff;border:3px solid var(--cream);border-radius:18px;padding:8px 22px;transform:rotate(-2deg);margin-bottom:26px;box-shadow:0 8px 0 rgba(0,0,0,.25)}
-  .price-badge b{font-family:"Baloo 2";font-size:2.6rem;line-height:1}
-  .price-badge span{font-weight:600;font-size:.9rem}
-  .newdish .actions{display:flex;gap:14px;flex-wrap:wrap}
-  .newdish .btn{border-color:var(--cream)}
-  .newdish .btn:hover{box-shadow:0 4px 0 var(--cream)}
-  .nd-photos{position:relative}
-  .nd-photos .main{border-radius:28px;overflow:hidden;border:4px solid var(--cream);box-shadow:0 24px 60px rgba(0,0,0,.45);transform:rotate(1.5deg)}
-  .nd-photos .side{position:absolute;width:38%;left:-8%;bottom:-8%;border-radius:20px;overflow:hidden;border:4px solid var(--cream);transform:rotate(-6deg);box-shadow:0 14px 30px rgba(0,0,0,.4)}
+/* ---------- Buttons: feedback on press, instantly ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;
+     font-size:1.0625rem;font-weight:600;letter-spacing:-.01em;white-space:nowrap;
+     transition:transform 100ms ease-out,background-color 150ms ease-out}
+.btn:active{transform:scale(.97)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#f21d05}
+.btn-red:active{background:var(--red-press)}
+.btn-ghost{background:rgba(29,26,23,.06);color:var(--ink)}
+.btn-ghost:hover{background:rgba(29,26,23,.1)}
+.on-dark .btn-ghost{background:rgba(255,255,255,.12);color:#fff}
+.on-dark .btn-ghost:hover{background:rgba(255,255,255,.18)}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.link{color:var(--red);font-weight:600}
+.link:hover{text-decoration:underline;text-underline-offset:3px}
 
-  .hero{background:radial-gradient(ellipse at 70% 30%,#b3170b 0%,var(--red-dk) 55%,#3d0602 100%);color:var(--cream);overflow:hidden}
-  .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center;padding-top:72px;padding-bottom:72px}
-  .hero h2{font-size:clamp(2.6rem,6vw,4.6rem);margin:16px 0 6px;color:#fff;font-family:"Baloo 2",sans-serif}
-  .hero .sub{font-family:var(--display);font-size:clamp(1.3rem,2.6vw,1.8rem);font-weight:600;color:var(--cream2)}
-  .hero p{margin:18px 0 30px;max-width:470px;opacity:.92}
-  .hero .actions{display:flex;gap:14px;flex-wrap:wrap}
-  .hero .btn{border-color:var(--cream)}
-  .hero .btn:hover{box-shadow:0 4px 0 var(--cream)}
-  .hero-img{border-radius:28px;overflow:hidden;border:4px solid var(--cream);transform:rotate(-1.5deg);box-shadow:0 20px 50px rgba(0,0,0,.4);aspect-ratio:4/4.4}
-  .hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
-  .hero-facts{display:flex;gap:28px;margin-top:36px;flex-wrap:wrap;font-size:.9rem}
-  .hero-facts b{display:block;font-family:"Baloo 2";font-size:1.6rem;color:#fff;line-height:1.1}
+/* ---------- Header: translucent material, content scrolls under ---------- */
+header{position:sticky;top:0;z-index:40;padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left);
+  background:rgba(251,250,247,.72);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);
+  transition:box-shadow .3s}
+header.scrolled{box-shadow:0 1px 0 var(--line),0 8px 24px -16px rgba(29,26,23,.25)}
+.nav{display:flex;align-items:center;gap:20px;height:var(--nav-h)}
+.brand img{height:30px;width:auto}
+.links{display:flex;gap:4px;list-style:none;margin-left:auto}
+.links a{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border-radius:999px;font-size:.875rem;font-weight:500;letter-spacing:-.005em;color:var(--ink2);transition:color .15s,background-color .15s}
+.links a:hover{color:var(--ink)}
+.links a[aria-current=true]{color:var(--ink);background:rgba(29,26,23,.07)}
+.links a:active{transform:scale(.97)}
+.links .season img{width:20px;height:20px}
+.links .season span{color:var(--red);font-weight:600}
+.nav-right{display:flex;align-items:center;gap:8px}
+.icon-btn{width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:var(--ink2);transition:background-color .15s,color .15s,transform 100ms}
+.icon-btn:hover{background:rgba(29,26,23,.07);color:var(--ink)}
+.icon-btn:active{transform:scale(.94)}
+.icon-btn svg{width:18px;height:18px}
+.nav .call{min-height:34px;padding:0 14px;font-size:.875rem}
 
-  .ticker{background:var(--brown);color:var(--cream);overflow:hidden;white-space:nowrap;padding:12px 0;font-family:"Baloo 2";font-weight:800;font-size:1.15rem;letter-spacing:.04em}
-  .ticker span{display:inline-block;animation:scroll 30s linear infinite}
-  .ticker i{color:var(--red);font-style:normal;margin:0 18px}
-  @keyframes scroll{to{transform:translateX(-50%)}}
+/* Language menu: a popover that grows out of its trigger */
+.lang{position:relative}
+.lang-btn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 10px 0 8px;border-radius:999px;font-size:.8125rem;font-weight:600;color:var(--ink2);transition:background-color .15s,transform 100ms}
+.lang-btn:hover,.lang-btn[aria-expanded=true]{background:rgba(29,26,23,.07);color:var(--ink)}
+.lang-btn:active{transform:scale(.96)}
+.flag{width:22px;height:15px;border-radius:3px;overflow:hidden;flex-shrink:0;box-shadow:0 0 0 .5px rgba(0,0,0,.18)}
+.flag svg{width:100%;height:100%;display:block}
+.lang-menu{position:absolute;right:0;top:calc(100% + 8px);min-width:190px;padding:6px;border-radius:16px;list-style:none;
+  background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(30px) saturate(180%);backdrop-filter:blur(30px) saturate(180%);
+  box-shadow:0 0 0 .5px rgba(0,0,0,.12),0 18px 50px -12px rgba(29,26,23,.35);
+  transform-origin:calc(100% - 30px) -8px;opacity:0;visibility:hidden}
+.lang-menu button{width:100%;display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;font-size:.9375rem;text-align:left}
+.lang-menu button:hover{background:rgba(29,26,23,.06)}
+.lang-menu button[aria-checked=true]{font-weight:600}
+.lang-menu button[aria-checked=true]::after{content:"";margin-left:auto;width:14px;height:14px;background:var(--red);
+  -webkit-mask:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="black" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>') center/contain no-repeat;
+  mask:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="black" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>') center/contain no-repeat}
 
-  section{padding:90px 0}
-  .head{text-align:center;max-width:660px;margin:0 auto 48px}
-  .head h2{font-size:clamp(2.2rem,5vw,3.4rem);margin:12px 0 10px;color:var(--brown)}
-  .head h2 em{color:var(--red);font-style:normal}
-  .head p{color:var(--muted)}
+/* Mobile local nav: every section one tap away, no hidden hamburger */
+.subnav{display:none}
 
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .step{background:#fff;border:3px solid var(--brown);border-radius:24px;padding:28px;box-shadow:6px 6px 0 var(--brown)}
-  .step .n{font-family:"Baloo 2";font-weight:800;font-size:2.6rem;color:var(--red);line-height:1}
-  .step h3{font-size:1.45rem;margin:8px 0 6px}
-  .step p{color:var(--muted);font-size:.95rem}
+/* ---------- Sections ---------- */
+section{padding:120px 0}
+.on-dark{background:var(--dark);color:var(--dark-ink)}
+.on-dark .muted{color:var(--dark-ink2)}
+.head{max-width:760px;margin:0 auto 56px;text-align:center}
+.head h2{margin:10px 0 14px}
+.head p{color:var(--ink2);font-size:1.1875rem;line-height:1.5}
+.on-dark .head p{color:var(--dark-ink2)}
 
-  .steaks{background:var(--brown);color:var(--cream)}
-  .steaks .head h2{color:var(--cream)}
-  .steaks .head p{color:var(--cream2);opacity:.85}
-  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-  .card{background:#fff;color:var(--text);border-radius:24px;overflow:hidden;border:3px solid var(--cream);display:flex;flex-direction:column}
-  .card .img{aspect-ratio:16/10;overflow:hidden;background:var(--red-dk)}
-  .card .img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-  .card:hover .img img{transform:scale(1.04)}
-  .card .body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px;flex:1}
-  .card .tags{display:flex;gap:6px;flex-wrap:wrap}
-  .card h3{font-size:1.65rem;margin-top:6px}
-  .card .alt{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
-  .card p{color:var(--muted);font-size:.93rem}
-  .sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:auto;padding-top:14px}
-  .sizes div{border:2px solid var(--brown);border-radius:14px;text-align:center;padding:8px 4px}
-  .sizes b{display:block;font-family:"Baloo 2";font-size:1.25rem;color:var(--red);line-height:1.1}
-  .sizes small{font-size:.72rem;font-weight:600;color:var(--muted)}
-  .sizes.one{grid-template-columns:1fr}
-  .incl{text-align:center;margin-top:32px;font-weight:600;color:var(--cream2)}
+/* Reveal on scroll (not gesture-driven, so a short eased transition is fine) */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.08s}.js .rv.d2{transition-delay:.16s}.js .rv.d3{transition-delay:.24s}
 
-  .sauce-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-  .sauce{background:#fff;border:3px solid var(--brown);border-radius:20px;padding:20px 16px;text-align:center}
-  .sauce .dot{width:44px;height:44px;border-radius:50%;margin:0 auto 10px;border:3px solid var(--brown)}
-  .sauce h3{font-size:1.15rem}
-  .sauce p{font-size:.82rem;color:var(--muted)}
-  .sauce-note{text-align:center;margin-top:22px;color:var(--muted);font-size:.9rem}
-  .doneness{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:40px}
-  .doneness div{padding:10px 16px;border-radius:999px;color:#fff;font-size:.85rem;text-align:center;line-height:1.2}
-  .doneness b{display:block;font-size:.7rem;letter-spacing:.08em;opacity:.85}
+/* 1. Full-screen hero: video fills the screen edge to edge, the offer floats over it on the left */
+#new{position:relative;isolation:isolate;overflow:hidden;background:var(--dark);
+  margin-top:calc(-1 * var(--hdr,52px));padding:calc(var(--hdr,52px) + 40px) 0 56px;min-height:100vh;min-height:100svh;display:flex;align-items:center}
+.hero-bg{position:absolute;inset:0;z-index:-1}
+.hero-bg video{width:100%;height:100%;object-fit:cover;object-position:center 55%;display:block}
+/* Scrim: dark where the words sit, clear where the food is; fades into the next section */
+.hero-bg::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,rgba(12,9,7,.82) 0%,rgba(12,9,7,.55) 34%,rgba(12,9,7,.08) 64%,rgba(12,9,7,0) 100%),
+             linear-gradient(180deg,rgba(12,9,7,.45) 0%,rgba(12,9,7,0) 22%,rgba(12,9,7,0) 70%,rgba(12,9,7,.7) 100%)}
+.nd-grid{width:100%}
+.nd-copy{max-width:470px;text-shadow:0 1px 18px rgba(0,0,0,.35)}
+#new .display{font-size:clamp(2.6rem,5vw,4.4rem);margin:12px 0 10px;color:#fff}
+#new .display em{color:var(--gold)}
+#new .lead{font-size:clamp(1.0625rem,1.6vw,1.3rem);color:#fff}
+#new p.desc{margin:14px 0 16px;font-size:.9375rem;line-height:1.55;color:rgba(255,255,255,.78)}
+.nd-list{list-style:none;display:grid;gap:6px;margin-bottom:22px;font-size:.9375rem}
+.nd-list li{display:flex;gap:12px;align-items:baseline;color:rgba(255,255,255,.92)}
+.nd-list li::before{content:"";flex-shrink:0;width:5px;height:5px;border-radius:50%;background:var(--gold);transform:translateY(-3px)}
+/* Seasonal collage: two tilted photos with cream frames + a red price tag, kept small so the video stays the star */
+.set{display:block;margin:2px 0 30px;text-shadow:none}
+.collage{position:relative;width:clamp(180px,16vw,230px);flex-shrink:0}
+.collage figure{margin:0;cursor:zoom-in;border:4px solid var(--cream);overflow:hidden;isolation:isolate;
+  transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.collage figure:active{transition-duration:.1s}
+.collage .main{border-radius:22px;transform:rotate(1.8deg);box-shadow:0 24px 50px -18px rgba(0,0,0,.75)}
+.collage .main img{width:100%;aspect-ratio:1086/978;object-fit:cover}
+.collage .side{position:absolute;width:40%;right:-26%;top:22%;border-radius:16px;transform:rotate(6deg);box-shadow:0 14px 30px -10px rgba(0,0,0,.7)}
+.collage .side img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.collage:hover .main{transform:rotate(.6deg) scale(1.02)}
+.collage:hover .side{transform:rotate(3deg) translateY(-4px)}
+.collage .price{position:relative;z-index:2;margin:18px 0 0 6%;display:inline-flex;align-items:baseline;gap:8px;padding:8px 18px 9px;border-radius:18px;background:var(--red);border:3px solid var(--cream);
+  transform:rotate(-2deg);box-shadow:0 8px 0 rgba(0,0,0,.25);white-space:nowrap;margin-bottom:6px}
+.price b{font-size:clamp(1.9rem,2.6vw,2.4rem);line-height:1;letter-spacing:-.03em;font-weight:800;color:#fff}
+.price span{color:#fff;font-size:.875rem;font-weight:600}
+#new .eyebrow{display:inline-block;background:var(--gold);color:var(--brown);padding:5px 12px;border-radius:999px;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;text-shadow:none}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+#new .btn-ghost{background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);text-shadow:none}
+#new .btn-ghost:hover{background:rgba(255,255,255,.24)}
+#new .hero-ui{position:absolute;right:max(20px,calc((100vw - 1160px) / 2 + 20px));bottom:28px;display:flex;align-items:center;gap:10px;z-index:2}
+#new .hero-ui .tag{font-size:.8125rem;font-weight:600;color:#fff;padding:7px 13px;border-radius:999px;
+  background:rgba(20,14,10,.38);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+#new .hero-ui .snd,#new .hero-ui .play{position:static;margin:0}
+#new .hero-ui .play{display:none;width:40px;height:40px}
+#new .hero-ui .play svg{width:18px;height:18px;margin-left:2px}
+#new.paused .hero-ui .play{display:flex}
+#new .hero-ui button{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;color:#fff;
+  background:rgba(20,14,10,.38);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);transition:transform 100ms ease-out,background-color .15s}
+#new .hero-ui button:active{transform:scale(.92)}
+#new .hero-ui .snd svg{width:20px;height:20px}
+#new .hero-ui .snd .on,#new .hero-ui .snd[aria-pressed=true] .off{display:none}#new .hero-ui .snd[aria-pressed=true] .on{display:block}
 
-  .more{background:var(--cream2)}
-  .menu-cols{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
-  .group{background:#fff;border:3px solid var(--brown);border-radius:24px;padding:26px}
-  .group h3{font-size:1.8rem;color:var(--red)}
-  .row{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:2px dashed var(--cream2)}
-  .row:last-child{border-bottom:0}
-  .row img{width:96px;height:96px;object-fit:cover;border-radius:16px;flex-shrink:0;background:var(--red-dk);box-shadow:0 6px 14px rgba(90,20,10,.22);transition:transform .3s}
-  .row:hover img{transform:scale(1.06) rotate(-1.5deg)}
-  .row .t{flex:1}
-  .row .t b{display:block;font-weight:600}
-  .row .t span{font-size:.82rem;color:var(--muted)}
-  .row .t b span{font-size:inherit;color:inherit}
-  .row .t b .rec{font-size:.65rem;color:#fff}
-  .row .p{font-family:"Baloo 2";font-weight:800;font-size:1.15rem;color:var(--brown);white-space:nowrap}
-  .rec{font-size:.65rem;background:var(--red);color:#fff;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle;letter-spacing:.06em}
+@media (min-width:821px) and (max-height:960px){ #new p.desc{display:none} .nd-list{margin-top:16px} }
+@media (min-width:821px) and (max-height:800px){ #new p.desc{display:none} #new .display{font-size:clamp(2.4rem,4.4vw,3.8rem)} .collage{width:160px} .nd-list{margin-bottom:14px} .collage .price{margin-top:14px} }
+/* Header over the video: dark glass, light text; turns back to light glass once past the hero */
+header.on-hero{background:rgba(12,9,7,.28);box-shadow:none}
+header.on-hero .links a,header.on-hero .subnav a,header.on-hero .icon-btn,header.on-hero .lang-btn{color:rgba(255,255,255,.82)}
+header.on-hero .links a:hover,header.on-hero .icon-btn:hover,header.on-hero .lang-btn:hover{color:#fff;background:rgba(255,255,255,.12)}
+header.on-hero .links a[aria-current=true],header.on-hero .subnav a[aria-current=true]{color:#fff;background:rgba(255,255,255,.16)}
+header.on-hero .subnav{border-top-color:rgba(255,255,255,.12)}
+header.on-hero .links .season span,header.on-hero .subnav .season span{color:#fff}
+header{transition:background-color .35s,box-shadow .3s}
 
-  .visit-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:stretch}
-  .visit-card{background:var(--red);color:#fff;border:3px solid var(--brown);border-radius:28px;padding:36px;box-shadow:8px 8px 0 var(--brown);display:flex;flex-direction:column;gap:20px}
-  .visit-card h3{font-size:2.2rem;line-height:1;font-family:"Baloo 2",sans-serif}
-  .visit-card .lbl{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;opacity:.8;font-weight:600}
-  .visit-card .val{font-size:1.1rem;font-weight:600}
-  .visit-card .val a{text-decoration:underline;text-underline-offset:3px}
-  .visit-card .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto}
-  .map{border:3px solid var(--brown);border-radius:28px;overflow:hidden;min-height:380px;background:#fff}
-  .map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+/* 2. About */
+#about{padding-bottom:0;text-align:center}
+#about .display{margin:12px 0 18px}
+#about .lead{color:var(--ink2);max-width:22em;margin:0 auto}
+#about p.desc{max-width:34em;margin:18px auto 30px;color:var(--ink2)}
+#about .actions{justify-content:center}
+.hero-photo{position:relative;margin-top:64px;border-radius:var(--radius-l);overflow:hidden;isolation:isolate;aspect-ratio:16/8}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.facts{position:absolute;left:24px;right:24px;bottom:24px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.fact{min-width:170px;padding:14px 22px;border-radius:var(--radius-m);text-align:left;color:#fff;
+  background:rgba(20,14,10,.42);-webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+.fact b{display:block;font-size:1.75rem;line-height:1.1;letter-spacing:-.025em;font-weight:700}
+.fact span{font-size:.875rem;font-weight:500;letter-spacing:.005em;opacity:.92}
+.ticker{margin-top:56px;overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding:16px 0;color:var(--ink2);
+  font-size:.9375rem;font-weight:600;letter-spacing:.06em;
+  -webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.ticker span{display:inline-block;animation:scroll 60s linear infinite}
+.ticker i{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--red);margin:0 22px;vertical-align:middle}
+@keyframes scroll{to{transform:translateX(-50%)}}
 
-  footer{background:var(--brown);color:var(--cream);padding:56px 0 36px;text-align:center}
-  footer img{height:150px;width:auto;margin:0 auto 18px}
-  footer p{opacity:.8;font-size:.9rem}
+/* 3. How */
+#how{background:var(--bg)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:var(--card);border-radius:var(--radius-l);padding:34px 30px 36px;box-shadow:0 1px 2px rgba(29,26,23,.04),0 12px 32px -18px rgba(29,26,23,.18)}
+.step .n{font-size:3.2rem;line-height:1;letter-spacing:-.04em;font-weight:700;color:var(--red)}
+.step h3{margin:18px 0 8px}
+.step p{color:var(--ink2);font-size:1rem}
 
-  .fab{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:10px;padding:10px calc(14px + env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-left));background:rgba(255,240,219,.96);border-top:3px solid var(--brown);box-shadow:0 -6px 18px rgba(53,21,0,.12)}
-  .fab a{flex:1;height:48px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:6px;border:3px solid var(--brown);font-weight:800;box-shadow:0 3px 0 var(--brown);font-size:1rem;white-space:nowrap}
-  .fab .call{background:var(--red);color:#fff;flex:1.4}
-  .fab .zalo{background:#fff;color:#0068ff}
+/* 4. Steak carousel: drag, flick, rubber-band */
+#steak{overflow:hidden}
+.car-viewport{position:relative;padding:0 var(--pad);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;outline:none}
+.car-viewport.dragging{cursor:grabbing}
+.car-viewport:focus-visible{outline:3px solid rgba(232,23,0,.55);outline-offset:6px;border-radius:var(--radius-l)}
+.car-track{display:flex;gap:20px;will-change:transform}
+.card{flex:0 0 clamp(284px,80vw,400px);background:var(--dark2);border-radius:var(--radius-l);overflow:hidden;display:flex;flex-direction:column;isolation:isolate;
+  box-shadow:inset 0 0 0 1px var(--dark-line)}
+.card .img{aspect-ratio:16/10;overflow:hidden;background:#2a1e18}
+.card .img img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.card .body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:.75rem;font-weight:600;letter-spacing:.01em;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.1);color:var(--dark-ink)}
+.chip.hot{background:var(--red);color:#fff}
+.card h3{margin-top:10px;color:#fff}
+.card .alt{font-size:.8125rem;letter-spacing:.01em;color:var(--dark-ink2);font-weight:500}
+.card p{color:var(--dark-ink2);font-size:.9375rem;line-height:1.5;margin-top:4px}
+.seg{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;margin-top:auto;padding:4px;border-radius:16px;background:rgba(255,255,255,.07)}
+.card .seg{margin-top:20px}
+.seg-ind{position:absolute;top:4px;bottom:4px;left:4px;border-radius:12px;background:rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 4px 12px rgba(0,0,0,.25);pointer-events:none}
+.seg button{position:relative;z-index:1;padding:9px 4px 8px;border-radius:12px;text-align:center;line-height:1.15;transition:transform 100ms ease-out}
+.seg button:active{transform:scale(.96)}
+.seg b{display:block;font-size:1.25rem;letter-spacing:-.02em;font-weight:700;color:#fff}
+.seg small{font-size:.6875rem;font-weight:600;letter-spacing:.04em;color:var(--dark-ink2)}
+.seg button[aria-pressed=true] small{color:var(--dark-ink)}
+.seg.one{grid-auto-columns:1fr}
+.seg.one .seg-ind{right:4px}
+.car-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:28px}
+.dots{display:flex;gap:8px}
+.dots i{width:8px;height:8px;border-radius:4px;background:rgba(255,255,255,.25);transition:width .35s cubic-bezier(.2,.8,.2,1),background-color .25s}
+.dots i.on{width:24px;background:#fff}
+.car-btns{display:flex;gap:10px}
+.round{width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.12);color:#fff;transition:background-color .15s,opacity .2s,transform 100ms}
+.round:hover{background:rgba(255,255,255,.2)}
+.round:active{transform:scale(.92)}
+.round[disabled]{opacity:.35;cursor:default}
+.round svg{width:18px;height:18px}
+.incl{margin-top:36px;color:var(--dark-ink2);font-size:.9375rem;text-align:center}
+
+/* 5. Sauces + doneness */
+.sauces{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.sauce{background:var(--card);border-radius:var(--radius-m);padding:22px 18px 22px;box-shadow:0 1px 2px rgba(29,26,23,.04),0 10px 28px -18px rgba(29,26,23,.2)}
+.sauce .dot{width:40px;height:40px;border-radius:50%;margin-bottom:16px;box-shadow:inset 0 -6px 10px rgba(0,0,0,.25),inset 0 3px 6px rgba(255,255,255,.25)}
+.sauce h3{font-size:1.125rem;letter-spacing:-.012em}
+.sauce p{font-size:.875rem;color:var(--ink2);margin-top:4px;line-height:1.45}
+.sauce-note{text-align:center;margin-top:24px;color:var(--ink2);font-size:.9375rem}
+.sauce-note b{color:var(--ink)}
+.done{margin-top:72px;background:var(--card);border-radius:var(--radius-l);padding:44px 44px 40px;display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:center;
+  box-shadow:0 1px 2px rgba(29,26,23,.04),0 18px 44px -24px rgba(29,26,23,.25)}
+.slice{width:240px;aspect-ratio:1.35;border-radius:46% 54% 50% 50%/56% 50% 50% 44%;background:#4a2716;padding:14px;
+  box-shadow:inset 0 -10px 24px rgba(0,0,0,.35),0 20px 40px -18px rgba(53,21,0,.6)}
+.slice div{width:100%;height:100%;border-radius:inherit;background:var(--dc,#c8402f);
+  box-shadow:inset 0 0 0 10px rgba(122,62,36,.55),inset 0 0 26px 14px rgba(90,45,25,.45)}
+.done h3{font-size:1.75rem;letter-spacing:-.022em}
+.readout{display:flex;align-items:baseline;gap:12px;margin:10px 0 4px;min-height:2.6rem}
+.readout b{font-size:2.1rem;letter-spacing:-.03em;font-weight:700;line-height:1.1}
+.readout span{color:var(--ink2);font-size:1.0625rem}
+.done .hint{font-size:.875rem;color:var(--ink3)}
+.dn{position:relative;margin-top:30px;height:44px;touch-action:none;cursor:pointer;user-select:none;-webkit-user-select:none}
+.dn-track{position:absolute;left:0;right:0;top:50%;height:10px;margin-top:-5px;border-radius:5px;
+  background:linear-gradient(90deg,#8e0f2a,#b3172b 20%,#c8402f 40%,#b8613e 60%,#8a5a3c 80%,#5a3a26)}
+.dn-knob{position:absolute;top:50%;left:0;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:#fff;
+  box-shadow:0 0 0 .5px rgba(0,0,0,.15),0 3px 10px rgba(0,0,0,.25);cursor:grab;outline:none;touch-action:none}
+.dn-knob::after{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--dc,#c8402f)}
+.dn-knob:focus-visible{box-shadow:0 0 0 4px rgba(232,23,0,.4),0 3px 10px rgba(0,0,0,.25)}
+.dn.dragging .dn-knob{cursor:grabbing}
+.dn-ticks{position:relative;height:2.9em;margin-top:6px;list-style:none}
+.dn-ticks li{position:absolute;top:0;width:18%;transform:translateX(-50%);text-align:center;font-size:.75rem;line-height:1.25;color:var(--ink3);cursor:pointer;transition:color .2s}
+.dn-ticks li:nth-child(1){left:0}.dn-ticks li:nth-child(2){left:20%}.dn-ticks li:nth-child(3){left:40%}.dn-ticks li:nth-child(4){left:60%}.dn-ticks li:nth-child(5){left:80%}.dn-ticks li:nth-child(6){left:100%}
+.dn-ticks li b{display:block;font-size:.625rem;letter-spacing:.06em;font-weight:600}
+.dn-ticks li.on{color:var(--ink)}
+
+/* 6. Menu: inset grouped lists */
+#menu{background:var(--bg2)}
+.menu-cols{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;align-items:start}
+.group h3{font-size:1.25rem;letter-spacing:-.015em;margin:0 0 12px 6px}
+.list{background:var(--card);border-radius:var(--radius-m);padding:0 18px;box-shadow:0 1px 2px rgba(29,26,23,.04)}
+.row{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row img{width:64px;height:64px;object-fit:cover;border-radius:14px;flex-shrink:0;background:var(--bg2)}
+.row .t{flex:1;min-width:0}
+.row .t b{display:block;font-weight:600;font-size:1rem;letter-spacing:-.008em;line-height:1.3}
+.row .t > span{display:block;font-size:.875rem;color:var(--ink2);line-height:1.4;margin-top:2px}
+.row .t b span{font:inherit;color:inherit}
+.row .p{font-weight:600;font-size:1rem;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.row .t b .rec,.rec{display:inline-block;font-size:.625rem;line-height:1.5;font-weight:700;letter-spacing:.06em;background:var(--red);color:#fff;padding:2px 7px;border-radius:999px;margin-left:6px;vertical-align:2px}
+.dk{width:44px;height:44px;flex-shrink:0;border-radius:12px;background:var(--bg2);display:flex;align-items:center;justify-content:center}
+.dk svg{width:30px;height:30px;display:block}
+.row .dk{width:64px;height:56px}
+.dk.photo{padding:0;overflow:hidden}
+.dk.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.dk.pic img{max-height:46px;max-width:56px;width:auto;height:auto;display:block;filter:drop-shadow(0 2px 3px rgba(0,0,0,.18))}
+
+/* 7. Visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:24px;align-items:stretch}
+.visit-card{position:relative;background:var(--card);border-radius:var(--radius-l);padding:36px;display:flex;flex-direction:column;gap:22px;
+  box-shadow:0 1px 2px rgba(29,26,23,.04),0 18px 44px -24px rgba(29,26,23,.25)}
+.visit-card h3{font-size:1.75rem;letter-spacing:-.022em;padding-right:40px}
+.lbl{font-size:.8125rem;font-weight:600;letter-spacing:.01em;color:var(--ink3)}
+.val{font-size:1.0625rem;font-weight:500;margin-top:2px}
+.val a{color:var(--red);font-weight:600}
+.visit-card .actions{margin-top:auto}
+.mascot{position:absolute;right:20px;top:-34px;width:84px;filter:drop-shadow(0 10px 14px rgba(53,21,0,.18))}
+.bubble{position:absolute;right:108px;top:-16px;font-size:.8125rem;font-weight:600;background:var(--ink);color:#fff;padding:7px 13px;border-radius:14px 14px 4px 14px;white-space:nowrap;box-shadow:0 8px 20px -8px rgba(0,0,0,.4)}
+.map{border-radius:var(--radius-l);overflow:hidden;min-height:420px;background:var(--bg2);isolation:isolate}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+.social{display:flex;gap:10px;margin-top:8px}
+.soc{width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(29,26,23,.06);color:var(--ink);transition:background-color .15s,transform 100ms}
+.soc:hover{background:rgba(29,26,23,.11)}
+.soc:active{transform:scale(.92)}
+.soc svg{width:18px;height:18px}
+
+/* Space & guests: bento gallery */
+#space{padding:110px 0 120px}
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,17vw,230px);grid-auto-flow:dense;gap:12px}
+.ph{position:relative;margin:0;border-radius:var(--radius-m);overflow:hidden;background:var(--bg2);isolation:isolate;cursor:zoom-in}
+.t-big{grid-column:span 2;grid-row:span 2}.t-tall{grid-row:span 2}.t-wide{grid-column:span 2}.ph.extra{display:none}
+.ph video{width:100%;height:100%;object-fit:cover;display:block}
+.vid{cursor:default}
+.vid video{cursor:pointer}
+.vid button{position:absolute;display:flex;align-items:center;justify-content:center;color:#fff;border-radius:50%;
+  background:rgba(20,14,10,.42);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);transition:transform 100ms ease-out,background-color .15s}
+.vid button:active{transform:scale(.92)}
+.vid .snd{right:12px;bottom:12px;width:40px;height:40px}
+.vid .snd svg{width:20px;height:20px}
+.vid .snd .on,.vid .snd[aria-pressed=true] .off{display:none}.vid .snd[aria-pressed=true] .on{display:block}
+.vid .play{left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;display:none}
+.vid .play svg{width:28px;height:28px;margin-left:3px}
+.vid.paused .play{display:flex}
+.more-chip{position:absolute;right:12px;bottom:12px;font-size:.875rem;font-weight:600;color:#fff;padding:8px 14px;border-radius:999px;
+  background:rgba(20,14,10,.5);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.ph:hover img{transform:scale(1.03)}
+.ph:active{transform:scale(.985);transition:transform 100ms ease-out}
+.ph figcaption{position:absolute;left:12px;bottom:12px;font-size:.8125rem;font-weight:600;color:#fff;padding:5px 11px;border-radius:999px;
+  background:rgba(20,14,10,.42);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+/* Empty slot (only outside bonsteak.com): tells the owner which file to add */
+.ph.missing,.rcard.missing{cursor:default;display:flex;align-items:center;justify-content:center;text-align:center;
+  background:repeating-linear-gradient(135deg,rgba(29,26,23,.035) 0 12px,transparent 12px 24px),var(--bg2);box-shadow:inset 0 0 0 1.5px rgba(29,26,23,.12)}
+.ph.missing img,.rcard.missing img,.ph.missing figcaption{display:none}
+.slot{font-size:.8125rem;line-height:1.4;color:var(--ink2);padding:12px}
+.slot b{display:block;font-size:.9375rem;color:var(--ink);margin-bottom:2px}
+.slot code{font:500 .75rem/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(29,26,23,.06);padding:2px 6px;border-radius:6px}
+.ph:not(.missing) .slot,.rcard:not(.missing) .slot{display:none}
+
+/* Reviews: one white card style, all the same size */
+#reviews{overflow:hidden;background:var(--bg2)}
+.src{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+.src > a{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border-radius:999px;background:var(--card);font-size:.875rem;font-weight:600;color:var(--ink);
+  box-shadow:0 1px 2px rgba(29,26,23,.06);transition:background-color .15s,transform 100ms}
+.src > a:hover{background:#fff}.src > a:active{transform:scale(.97)}
+.src b{font-size:.9375rem}.src svg{width:16px;height:16px;color:var(--ink3)}
+.stars{color:#f4b400;letter-spacing:.08em;font-size:.875rem}
+.rcard{flex:0 0 clamp(272px,80vw,340px);margin:0;display:flex;flex-direction:column;gap:10px;padding:22px 22px 18px;border-radius:var(--radius-m);background:var(--card);
+  box-shadow:0 1px 2px rgba(29,26,23,.05),0 14px 34px -22px rgba(29,26,23,.35)}
+.rcard .rc-head{display:flex;align-items:center;gap:12px;min-width:0}
+.rcard .rc-head div{min-width:0}
+.av{width:40px;height:40px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;font-size:1.0625rem}
+.rcard .rc-head b{display:block;font-size:.9375rem;font-weight:600;letter-spacing:-.005em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rcard .rc-head small{display:block;font-size:.75rem;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rc-stars{color:#f4b400;letter-spacing:.1em;font-size:1rem;line-height:1}
+.rcard p{flex:none;height:7.5em;font-size:.9375rem;line-height:1.5;color:var(--ink);display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.rc-rate{font-size:.75rem;color:var(--ink2);min-height:1.2em}
+.rcard .rc-foot{display:flex;align-items:center;gap:6px;padding-top:12px;margin-top:auto;border-top:1px solid var(--line);font-size:.75rem;font-weight:600;color:var(--ink3)}
+.rcard .rc-foot svg{width:14px;height:14px}
+#reviews .dots i{background:rgba(29,26,23,.18)}
+#reviews .dots i.on{background:var(--ink)}
+#reviews .round{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(29,26,23,.08)}
+#reviews .round:hover{background:#fff}
+.rv-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:36px}
+#reviews .rv-links .btn-ghost{background:var(--card)}
 
 
-  .social{display:flex;gap:10px;align-items:center}
-  .soc{width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:3px solid var(--brown);transition:transform .15s,box-shadow .15s}
-  .soc svg{width:20px;height:20px}
-  .soc:hover{transform:translateY(-2px);box-shadow:0 3px 0 var(--brown)}
-  .soc.fb{background:#1877f2;color:#fff}
-  .soc.tt{background:#111;color:#fff}
-  .nav .social .soc{width:34px;height:34px;border-width:2px}
-  .nav .social .soc svg{width:16px;height:16px}
-  .visit-card .soc{border-color:var(--cream)}
-  footer .social{justify-content:center;margin:0 0 18px}
-  footer .soc{width:48px;height:48px;border-color:var(--cream)}
-  footer .soc svg{width:24px;height:24px}
+/* USD reference prices (rate set once in the script: USD_RATE) */
+.usd{font-weight:500;letter-spacing:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.usd:empty{display:none}
+.collage .price .usd{font-size:.9375rem;font-weight:700;color:#fff;opacity:.92}
+.fact b .usd{font-size:.9375rem;font-weight:600;opacity:.85}
+.seg .usd{display:block;font-size:.75rem;color:var(--gold);font-weight:600;margin:1px 0 2px}
+.row .p .usd{display:block;font-size:.75rem;color:var(--ink3);text-align:right;margin-top:1px}
+.sauce-note .usd{color:var(--ink3)}
+.usd-note{text-align:center;margin-top:10px;font-size:.8125rem;color:var(--dark-ink2);opacity:.8}
+#menu .usd-note{color:var(--ink3);margin-top:28px}
 
-  /* Mascot decorations */
-  .mascot{position:absolute;pointer-events:none;z-index:3;filter:drop-shadow(0 8px 14px rgba(53,21,0,.28))}
-  .mascot img{width:100%;height:auto;display:block}
-  @keyframes bob{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-10px) rotate(calc(var(--r,0deg) + 3deg))}}
-  @keyframes peek{0%,100%{transform:rotate(var(--r,0deg))}50%{transform:rotate(calc(var(--r,0deg) - 6deg))}}
-  .hero-wrap{position:relative}
-  .m-hero{width:150px;left:-48px;bottom:-34px;--r:-10deg;animation:bob 3.2s ease-in-out infinite}
-  .more{position:relative;overflow:hidden}
-  .m-menu{width:170px;right:-30px;top:36px;--r:14deg;animation:peek 4s ease-in-out infinite;transform-origin:bottom right;opacity:.95}
-  .visit-card{position:relative}
-  .m-visit{width:120px;right:-26px;top:-62px;--r:8deg;animation:bob 3.6s ease-in-out infinite}
-  .m-bubble{position:absolute;right:92px;top:-50px;background:#fff;color:var(--brown);font-family:"Baloo 2",sans-serif;font-weight:800;font-size:1rem;line-height:1.2;padding:8px 14px;border:3px solid var(--brown);border-radius:18px;box-shadow:4px 4px 0 var(--brown);z-index:3;white-space:nowrap}
-  .m-bubble::after{content:"";position:absolute;right:-12px;top:50%;width:14px;height:14px;background:#fff;border-right:3px solid var(--brown);border-top:3px solid var(--brown);transform:translateY(-50%) rotate(45deg)}
-  @media (max-width:820px){
-    .m-hero{width:104px;left:-10px;bottom:-26px}
-    .m-menu{width:110px;right:-24px;top:20px}
-    .m-visit{width:92px;right:-8px;top:-52px}
-    .m-bubble{right:78px;top:-40px;font-size:.9rem}
-  }
-  @media (prefers-reduced-motion:reduce){.mascot{animation:none}}
-  /* Seasonal nav tab: cow head + sparkle */
-  .nav ul{align-items:center}
-  .nav-season{position:relative;display:inline-flex;white-space:nowrap;flex-shrink:0;align-items:center;gap:6px;padding:4px 12px 4px 4px;border-radius:999px;background:linear-gradient(90deg,#fff4e0,#ffe2a8,#fff4e0);border:2px solid #e3a826;box-shadow:0 0 0 0 rgba(227,168,38,.6);animation:glow 2.4s ease-in-out infinite}
-  .nav-cow{width:30px;height:30px;object-fit:contain;transform-origin:50% 90%;animation:nod 2.4s ease-in-out infinite}
-  .nav-season .shine{font-weight:800;background:linear-gradient(100deg,var(--red) 0%,var(--red) 35%,#ffd45c 50%,var(--red) 65%,var(--red) 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;display:inline-block;animation:shimmer 2.6s linear infinite}
-  .nav-season:hover .shine{color:transparent}
-  .spk{position:absolute;width:10px;height:10px;background:#ffc21a;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:twinkle 1.8s ease-in-out infinite}
-  .spk.s1{top:-6px;right:4px}
-  .spk.s2{bottom:-5px;right:-6px;width:8px;height:8px;animation-delay:.6s}
-  .spk.s3{top:-7px;left:26px;width:7px;height:7px;animation-delay:1.2s}
-  @keyframes shimmer{0%{background-position:100% 0}100%{background-position:-150% 0}}
-  @keyframes twinkle{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(45deg)}}
-  @keyframes nod{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
-  @keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(227,168,38,.55)}50%{box-shadow:0 0 0 5px rgba(227,168,38,0)}}
-  @media (prefers-reduced-motion:reduce){.nav-season,.nav-cow,.nav-season .shine,.spk{animation:none}.spk{opacity:1}}
-  /* Find us badge (two cows) */
-  #visit .wrap{position:relative}
-  .v-badge{display:block;width:200px;height:auto;margin:0 auto 18px;transform:rotate(-6deg);filter:drop-shadow(4px 4px 0 rgba(53,21,0,.18));transition:transform .35s}
-  .v-badge:hover{transform:rotate(0) scale(1.05)}
-  @media (min-width:1100px){ .v-badge{position:absolute;right:10px;top:-58px;width:178px;margin:0;transform:rotate(7deg)} }
-  @media (max-width:820px){ .v-badge{width:170px} }
-  /* Find us nav pill + shaking sticker */
-  .nav-find{position:relative;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;flex-shrink:0;padding:4px 10px 4px 14px;border-radius:999px;background:linear-gradient(90deg,#fff,#ffe7e2,#fff);border:2px solid var(--red);font-weight:800;color:var(--red-dk);animation:glowred 2.6s ease-in-out infinite}
-  .nav-find:hover{color:var(--red)}
-  .find-stk{width:40px;height:40px;object-fit:contain;margin:-4px 0;transform-origin:50% 60%;animation:shake 2.6s ease-in-out infinite}
-  .nav-find:hover .find-stk{animation-duration:.6s}
-  @keyframes shake{0%,55%,100%{transform:rotate(8deg)}60%{transform:rotate(-14deg) scale(1.08)}65%{transform:rotate(14deg) scale(1.08)}70%{transform:rotate(-10deg)}75%{transform:rotate(10deg)}80%{transform:rotate(-4deg)}85%{transform:rotate(8deg)}}
-  @keyframes glowred{0%,100%{box-shadow:0 0 0 0 rgba(232,23,0,.35)}50%{box-shadow:0 0 0 5px rgba(232,23,0,0)}}
-  @media (prefers-reduced-motion:reduce){.nav-find,.find-stk{animation:none}}
-  /* Drink icons */
-  .dk{width:44px;height:44px;flex-shrink:0;border-radius:14px;background:var(--cream);border:2px solid var(--brown);box-shadow:2px 2px 0 var(--brown);display:flex;align-items:center;justify-content:center;transition:transform .25s}
-  .dk svg{width:30px;height:30px;display:block}
-  .dk-row:hover .dk{transform:rotate(-8deg) scale(1.08)}
-  @media (max-width:820px){ .nav .social{display:none} }
-  .m-season{display:none}
-  @media (max-width:1060px){ .m-season{display:inline-flex} }
-  @media (max-width:820px){ .m-season{font-size:.85rem;padding:3px 10px 3px 3px} .m-season .nav-cow{width:26px;height:26px} }
-  @media (max-width:359px){ .m-season{padding:3px;gap:0} .m-season .shine{display:none} .m-season .nav-cow{width:28px;height:28px} .m-season .spk.s3{left:auto;right:-4px;top:auto;bottom:-4px} }
+/* Lightbox: grows out of the photo you tapped, drag down to dismiss, swipe sideways */
+.lb{position:fixed;inset:0;z-index:80;visibility:hidden;touch-action:none}
+.lb.open{visibility:visible}
+.lb-scrim{position:absolute;inset:0;background:#000;opacity:0}
+.lb-img{position:absolute;border-radius:14px;will-change:transform;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;transform-origin:50% 50%}
+.lb-ui{position:absolute;inset:0;pointer-events:none;opacity:0}
+.lb-ui button{pointer-events:auto;position:absolute;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;
+  background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);transition:background-color .15s,transform 100ms}
+.lb-ui button:hover{background:rgba(255,255,255,.24)}
+.lb-ui button:active{transform:scale(.92)}
+.lb-ui button svg{width:18px;height:18px}
+.lb-close{top:calc(14px + env(safe-area-inset-top));right:14px}
+.lb-prev{left:14px;top:50%;margin-top:-22px}
+.lb-next{right:14px;top:50%;margin-top:-22px}
+.lb-count{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom));font-size:.8125rem;font-weight:600;color:rgba(255,255,255,.8);font-variant-numeric:tabular-nums}
+@media (max-width:820px){ .lb-prev,.lb-next{display:none} }
 
-  @media (max-width:1060px){ .nav ul{display:none} }
-  @media (max-width:960px){ .sauce-grid{grid-template-columns:repeat(3,1fr)} }
-  @media (max-width:820px){
-    .nd-grid,.hero-grid,.visit-grid,.cards,.menu-cols,.steps{grid-template-columns:1fr}
-    .nd-grid{padding-top:32px;padding-bottom:56px;gap:36px}
-    .nd-photos{order:-1;margin:0 8px 20px}
-    .nd-photos .side{width:34%;left:auto;right:-4%;bottom:auto;top:-14px;transform:rotate(6deg)}
-    .hero-grid{padding-top:48px;padding-bottom:56px}
-    .hero-img{transform:none;aspect-ratio:4/3.4}
-    .sauce-grid{grid-template-columns:1fr 1fr}
-    section{padding:64px 0}
-    .fab{display:flex}
-    body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
-    .nav .call span{display:none}
-    .nav .call{display:none}
-  }
-  @media (max-width:420px){
-    .nav .brand img{height:32px}
-    .langs{gap:4px}
-    .langs button{width:28px;height:20px}
-    .nav .call{display:none}
-  }
+/* Footer */
+footer{background:var(--dark);color:var(--dark-ink2);padding:64px 0 40px;text-align:center;font-size:.875rem}
+footer img{height:120px;width:auto;margin:0 auto 22px}
+footer .social{justify-content:center;margin:0 0 18px}
+footer .soc{background:rgba(255,255,255,.1);color:#fff}
+footer .soc:hover{background:rgba(255,255,255,.18)}
+footer a{color:var(--dark-ink)}
+
+/* Mobile action bar: translucent, floating */
+.fab{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:45;display:none;gap:8px;padding:8px;border-radius:24px;
+  background:rgba(251,250,247,.72);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);
+  box-shadow:0 0 0 .5px rgba(0,0,0,.1),0 16px 40px -12px rgba(29,26,23,.35)}
+.fab .btn{flex:1;min-height:48px;padding:0 12px}
+.fab .call{flex:1.4}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1240px){ .nav .social-mini{display:none} }
+@media (max-width:1060px){ .links{display:none} .nav-right{margin-left:auto} }
+@media (max-width:820px){
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(130px,40vw,200px);gap:8px}
+  #space{padding:84px 0}
+}
+@media (max-width:1060px){
+  .subnav{display:block;border-top:1px solid var(--line)}
+  .subnav ul{display:flex;gap:4px;list-style:none;overflow-x:auto;scrollbar-width:none;padding:6px 16px;-webkit-mask:linear-gradient(90deg,#000 88%,transparent);mask:linear-gradient(90deg,#000 88%,transparent)}
+  .subnav ul::-webkit-scrollbar{display:none}
+  .subnav a{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:999px;font-size:.875rem;font-weight:500;color:var(--ink2);white-space:nowrap}
+  .subnav a[aria-current=true]{color:var(--ink);background:rgba(29,26,23,.07)}
+  .subnav .season img{width:18px;height:18px}
+  .subnav .season span{color:var(--red);font-weight:600}
+  html{scroll-padding-top:calc(var(--nav-h) + 56px)}
+}
+@media (max-width:960px){ .sauces{grid-template-columns:repeat(3,1fr)} .done{grid-template-columns:1fr;text-align:center;gap:28px;padding:36px 24px 32px} .slice{margin:0 auto;width:200px} .readout{justify-content:center} }
+@media (max-width:820px){
+  section{padding:84px 0}
+  .nd-grid,.visit-grid,.menu-cols,.steps{grid-template-columns:minmax(0,1fr)}
+  #new{align-items:flex-end;padding-bottom:104px}
+  .hero-bg::after{background:linear-gradient(180deg,rgba(12,9,7,.5) 0%,rgba(12,9,7,0) 24%,rgba(12,9,7,.15) 45%,rgba(12,9,7,.82) 78%,rgba(12,9,7,.92) 100%)}
+  #new p.desc,.nd-list{display:none}
+  .nd-copy{max-width:none}
+  #new .hero-ui{top:calc(var(--hdr,97px) + 12px);bottom:auto;right:16px}
+  #new .hero-ui .tag{display:none}
+  .set{margin:6px 0 28px}
+  .collage{width:150px}
+  .collage figure{border-width:3px}
+  .collage .price{padding:6px 14px 7px;margin:12px 0 0;white-space:nowrap}
+  .price b{font-size:1.6rem}
+  .price span{font-size:.75rem}
+  #new .actions{display:none}  /* the floating Call / Zalo bar already sits at the bottom on phones */
+  .hero-photo{aspect-ratio:4/4.2;margin-top:44px}
+  .facts{left:12px;right:12px;bottom:12px;gap:8px}
+  .fact{min-width:0;flex:1;padding:12px 14px}
+  .fact b{font-size:1.25rem}
+  .fact span{font-size:.75rem}
+  .nav .call,.nav .social-mini{display:none}
+  .fab{display:flex}
+  body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  .sauces{grid-template-columns:1fr 1fr}
+  .sauces .sauce:last-child{grid-column:1/-1}
+  .visit-card{padding:28px 24px}
+  .head{margin-bottom:40px}
+  .car-btns{display:none}
+  .car-foot{justify-content:center}
+}
+@media (max-width:420px){ .brand img{height:26px} .lang-btn .code{display:none} .dn-ticks li{font-size:.6875rem} }
+
+/* ---------- Accessibility: motion, transparency, contrast ---------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{transform:none;transition:opacity .3s ease}
+  .ticker span{animation:none}
+  .dots i{transition:none}
+}
+@media (prefers-reduced-transparency:reduce){
+  header,.fab,.lang-menu{background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none}
+  .fact{background:rgba(20,14,10,.82);-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+@media (prefers-contrast:more){
+  header,.fab,.lang-menu{background:var(--bg);box-shadow:0 0 0 1px var(--ink)}
+  .muted,.head p,.row .t > span,.sauce p{color:var(--ink)}
+  .fact{background:rgba(0,0,0,.85)}
+}
 </style>
 </head>
 <body>
 
-<header>
+<header id="top">
   <div class="wrap nav">
-    <a href="#" class="brand" aria-label="BON Steak on Stone"><img src="assets/wordmark-red.svg" alt="BON · Steak on Stone"></a>
-    <ul>
-      <li><a href="#new" class="nav-season"><img class="nav-cow" src="assets/mascot.svg" alt="" aria-hidden="true"><span class="shine" data-i18n="nav_new">Seasonal</span><i class="spk s1" aria-hidden="true"></i><i class="spk s2" aria-hidden="true"></i><i class="spk s3" aria-hidden="true"></i></a></li>
+    <a href="#" class="brand" aria-label="BON Steak on Stone"><img src="assets/wordmark-red.svg" alt="BON · Steak on Stone" width="120" height="60"></a>
+    <ul class="links">
+      <li><a href="#new" class="season"><img src="assets/mascot.svg" alt="" aria-hidden="true"><span data-i18n="nav_new">Seasonal</span></a></li>
+      <li><a href="#space" data-i18n="nav_space">Không gian</a></li>
+      <li><a href="#reviews" data-i18n="nav_reviews">Đánh giá</a></li>
       <li><a href="#steak" data-i18n="nav_steak">Steak</a></li>
       <li><a href="#sauce" data-i18n="nav_sauce">Sốt</a></li>
       <li><a href="#menu" data-i18n="nav_menu">Thực đơn</a></li>
-      <li><a href="#visit" class="nav-find"><span data-i18n="nav_visit">Địa chỉ</span><img class="find-stk" src="assets/badge.svg" alt="" aria-hidden="true"></a></li>
+      <li><a href="#visit" data-i18n="nav_visit">Địa chỉ</a></li>
     </ul>
     <div class="nav-right">
-      <a href="#new" class="nav-season m-season" aria-label="Seasonal"><img class="nav-cow" src="assets/mascot.svg" alt="" aria-hidden="true"><span class="shine" data-i18n="nav_new">Seasonal</span><i class="spk s1" aria-hidden="true"></i><i class="spk s2" aria-hidden="true"></i><i class="spk s3" aria-hidden="true"></i></a>
-      <div class="social"><a class="soc fb" href="https://www.facebook.com/profile.php?id=61596245261154" target="_blank" rel="noopener" aria-label="Facebook BON Steak" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></svg></a><a class="soc tt" href="https://www.tiktok.com/@bongbanbo170" target="_blank" rel="noopener" aria-label="TikTok @bongbanbo170" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div>
-      <div class="langs" role="group" aria-label="Language">
-        <button data-lang="vi" title="Tiếng Việt" aria-label="Tiếng Việt">
-          <svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#da251d"/><polygon fill="#ff0" points="15,4 16.18,7.64 20,7.64 16.91,9.88 18.09,13.52 15,11.27 11.91,13.52 13.09,9.88 10,7.64 13.82,7.64"/></svg>
-        </button>
-        <button data-lang="en" title="English" aria-label="English">
-          <svg viewBox="0 0 60 40"><clipPath id="uk"><rect width="60" height="40"/></clipPath><g clip-path="url(#uk)"><rect width="60" height="40" fill="#012169"/><path d="M0,0 60,40M60,0 0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 60,40M60,0 0,40" stroke="#c8102e" stroke-width="3"/><path d="M30,0V40M0,20H60" stroke="#fff" stroke-width="12"/><path d="M30,0V40M0,20H60" stroke="#c8102e" stroke-width="7"/></g></svg>
-        </button>
-        <button data-lang="ko" title="한국어" aria-label="한국어">
-          <svg viewBox="0 0 36 24"><rect width="36" height="24" fill="#fff"/><g transform="translate(18 12) rotate(33.7)"><path d="M-6,0a6,6 0 0 1 12,0a3,3 0 0 1 -6,0a3,3 0 0 0 -6,0z" fill="#cd2e3a"/><path d="M-6,0a6,6 0 0 0 12,0a3,3 0 0 1 -6,0a3,3 0 0 0 -6,0z" fill="#0047a0"/></g><g fill="#000"><g transform="translate(7.5 5.5) rotate(-56.3)"><rect x="-3" y="-2.2" width="6" height="1"/><rect x="-3" y="-.5" width="6" height="1"/><rect x="-3" y="1.2" width="6" height="1"/></g><g transform="translate(28.5 18.5) rotate(-56.3)"><rect x="-3" y="-2.2" width="2.6" height="1"/><rect x=".4" y="-2.2" width="2.6" height="1"/><rect x="-3" y="-.5" width="2.6" height="1"/><rect x=".4" y="-.5" width="2.6" height="1"/><rect x="-3" y="1.2" width="2.6" height="1"/><rect x=".4" y="1.2" width="2.6" height="1"/></g><g transform="translate(28.5 5.5) rotate(56.3)"><rect x="-3" y="-2.2" width="6" height="1"/><rect x="-3" y="-.5" width="2.6" height="1"/><rect x=".4" y="-.5" width="2.6" height="1"/><rect x="-3" y="1.2" width="6" height="1"/></g><g transform="translate(7.5 18.5) rotate(56.3)"><rect x="-3" y="-2.2" width="2.6" height="1"/><rect x=".4" y="-2.2" width="2.6" height="1"/><rect x="-3" y="-.5" width="6" height="1"/><rect x="-3" y="1.2" width="2.6" height="1"/><rect x=".4" y="1.2" width="2.6" height="1"/></g></g></svg>
-        </button>
-        <button data-lang="zh" title="中文" aria-label="中文">
-          <svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#de2910"/><g fill="#ffde00"><polygon points="5,2 5.94,4.9 9,4.9 6.53,6.69 7.47,9.59 5,7.8 2.53,9.59 3.47,6.69 1,4.9 4.06,4.9"/><circle cx="10" cy="2" r=".9"/><circle cx="12" cy="4" r=".9"/><circle cx="12" cy="7" r=".9"/><circle cx="10" cy="9" r=".9"/></g></svg>
-        </button>
+      <a class="icon-btn social-mini" href="https://www.facebook.com/profile.php?id=61596245261154" target="_blank" rel="noopener" aria-label="Facebook BON Steak" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></svg></a>
+      <a class="icon-btn social-mini" href="https://www.tiktok.com/@bongbanbo170" target="_blank" rel="noopener" aria-label="TikTok @bongbanbo170" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+      <div class="lang">
+        <button class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Language"><span class="flag" id="lang-flag"></span><span class="code" id="lang-code">VI</span></button>
+        <ul class="lang-menu" id="lang-menu" role="menu">
+          <li><button role="menuitemradio" data-lang="vi"><span class="flag"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#da251d"/><polygon fill="#ff0" points="15,4 16.18,7.64 20,7.64 16.91,9.88 18.09,13.52 15,11.27 11.91,13.52 13.09,9.88 10,7.64 13.82,7.64"/></svg></span>Tiếng Việt</button></li>
+          <li><button role="menuitemradio" data-lang="en"><span class="flag"><svg viewBox="0 0 60 40"><clipPath id="uk"><rect width="60" height="40"/></clipPath><g clip-path="url(#uk)"><rect width="60" height="40" fill="#012169"/><path d="M0,0 60,40M60,0 0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 60,40M60,0 0,40" stroke="#c8102e" stroke-width="3"/><path d="M30,0V40M0,20H60" stroke="#fff" stroke-width="12"/><path d="M30,0V40M0,20H60" stroke="#c8102e" stroke-width="7"/></g></svg></span>English</button></li>
+          <li><button role="menuitemradio" data-lang="ko"><span class="flag"><svg viewBox="0 0 36 24"><rect width="36" height="24" fill="#fff"/><g transform="translate(18 12) rotate(33.7)"><path d="M-6,0a6,6 0 0 1 12,0a3,3 0 0 1 -6,0a3,3 0 0 0 -6,0z" fill="#cd2e3a"/><path d="M-6,0a6,6 0 0 0 12,0a3,3 0 0 1 -6,0a3,3 0 0 0 -6,0z" fill="#0047a0"/></g><g fill="#000"><g transform="translate(7.5 5.5) rotate(-56.3)"><rect x="-3" y="-2.2" width="6" height="1"/><rect x="-3" y="-.5" width="6" height="1"/><rect x="-3" y="1.2" width="6" height="1"/></g><g transform="translate(28.5 18.5) rotate(-56.3)"><rect x="-3" y="-2.2" width="2.6" height="1"/><rect x=".4" y="-2.2" width="2.6" height="1"/><rect x="-3" y="-.5" width="2.6" height="1"/><rect x=".4" y="-.5" width="2.6" height="1"/><rect x="-3" y="1.2" width="2.6" height="1"/><rect x=".4" y="1.2" width="2.6" height="1"/></g><g transform="translate(28.5 5.5) rotate(56.3)"><rect x="-3" y="-2.2" width="6" height="1"/><rect x="-3" y="-.5" width="2.6" height="1"/><rect x=".4" y="-.5" width="2.6" height="1"/><rect x="-3" y="1.2" width="6" height="1"/></g><g transform="translate(7.5 18.5) rotate(56.3)"><rect x="-3" y="-2.2" width="2.6" height="1"/><rect x=".4" y="-2.2" width="2.6" height="1"/><rect x="-3" y="-.5" width="6" height="1"/><rect x="-3" y="1.2" width="2.6" height="1"/><rect x=".4" y="1.2" width="2.6" height="1"/></g></g></svg></span>한국어</button></li>
+          <li><button role="menuitemradio" data-lang="zh"><span class="flag"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#de2910"/><g fill="#ffde00"><polygon points="5,2 5.94,4.9 9,4.9 6.53,6.69 7.47,9.59 5,7.8 2.53,9.59 3.47,6.69 1,4.9 4.06,4.9"/><circle cx="10" cy="2" r=".9"/><circle cx="12" cy="4" r=".9"/><circle cx="12" cy="7" r=".9"/><circle cx="10" cy="9" r=".9"/></g></svg></span>中文</button></li>
+        </ul>
       </div>
-      <a href="tel:0906686170" class="btn btn-red call">📞 <span>0906 686 170</span></a>
+      <a href="tel:0906686170" class="btn btn-red call">0906 686 170</a>
     </div>
   </div>
+  <nav class="subnav" aria-label="Sections">
+    <ul>
+      <li><a href="#new" class="season"><img src="assets/mascot.svg" alt="" aria-hidden="true"><span data-i18n="nav_new">Seasonal</span></a></li>
+      <li><a href="#space" data-i18n="nav_space">Không gian</a></li>
+      <li><a href="#reviews" data-i18n="nav_reviews">Đánh giá</a></li>
+      <li><a href="#steak" data-i18n="nav_steak">Steak</a></li>
+      <li><a href="#sauce" data-i18n="nav_sauce">Sốt</a></li>
+      <li><a href="#menu" data-i18n="nav_menu">Thực đơn</a></li>
+      <li><a href="#visit" data-i18n="nav_visit">Địa chỉ</a></li>
+    </ul>
+  </nav>
 </header>
 
-<section class="newdish" id="new" style="padding:0">
+<main>
+<!-- 1. SEASONAL — sửa món theo mùa ở đây (xem file bàn giao) -->
+<section id="new" class="on-dark vid">
+  <!-- Video nền đầu trang: assets/space-video.mp4 (+ ảnh bìa space-video-poster.jpg). Video ngang 1920×1080 sẽ nét nhất trên máy tính;
+       video dọc vẫn dùng được (máy tính sẽ cắt bớt trên/dưới). Tự chạy không tiếng, khách bấm loa để nghe. -->
+  <div class="hero-bg">
+    <video autoplay muted loop playsinline preload="auto" poster="assets/space-video-poster.jpg" aria-label="Video bữa steak đá nóng tại BON"><source src="assets/space-video.mp4" type="video/mp4"></video>
+  </div>
   <div class="wrap nd-grid">
-    <div>
-      <span class="tag gold" data-i18n="nd_tag">Seasonal · Mùa nào thức nấy</span>
-      <h1>Steak<em>mas</em> Season</h1>
-      <div class="sub" data-i18n="nd_sub">Set Giáng Sinh — cây thông bò trên đá nóng</div>
-      <p data-i18n="nd_desc">Những lát bò mềm xếp thành cây thông xen ớt chuông đỏ, vàng, xanh, có ngôi sao trên đỉnh. Dọn trên phiến đá nóng xèo xèo ngay tại bàn, kèm bơ thảo mộc, salad và bánh mì.</p>
-      <ul class="nd-list">
+    <div class="nd-copy">
+      <span class="eyebrow rv" data-i18n="nd_tag">Seasonal · Mùa nào thức nấy</span>
+      <h1 class="display rv d1">Steak<em>mas</em> Season</h1>
+      <div class="lead rv d1" data-i18n="nd_sub">Set Giáng Sinh — cây thông bò trên đá nóng</div>
+      <p class="desc rv d2" data-i18n="nd_desc">Những lát bò mềm xếp thành cây thông xen ớt chuông đỏ, vàng, xanh, có ngôi sao trên đỉnh. Dọn trên phiến đá nóng xèo xèo ngay tại bàn, kèm bơ thảo mộc, salad và bánh mì.</p>
+      <ul class="nd-list rv d2">
         <li data-i18n="nd_i1">Bò nướng đá xếp hình cây thông</li>
         <li data-i18n="nd_i2">Bơ hương thảo trên đá nóng</li>
         <li data-i18n="nd_i3">Salad rau tươi & bánh mì giòn</li>
       </ul>
-      <div class="price-badge"><b>149K</b><span data-i18n="nd_only">chỉ 149.000đ / set</span></div>
-      <div class="actions">
-        <a href="tel:0906686170" class="btn btn-red" data-i18n="cta_book">Gọi đặt bàn</a>
-        <a href="https://zalo.me/0906686170" target="_blank" rel="noopener" class="btn btn-cream" data-i18n="cta_zalo">Nhắn Zalo</a>
+      <div class="set rv d3">
+        <div class="collage" data-group="season">
+          <figure class="main"><img src="assets/xmas-set-2.jpg" alt="Set Giáng Sinh BON – bò xếp hình cây thông trên đá nóng" width="1086" height="978" draggable="false"></figure>
+          <figure class="side"><img src="assets/xmas-set.jpg" alt="Set Giáng Sinh BON trên bàn" width="900" height="1200" draggable="false"></figure>
+          <div class="price"><b>149K</b><span class="usd" data-vnd="149000"></span><span data-i18n="nd_only">chỉ 149.000đ / set</span></div>
+        </div>
+      </div>
+      <div class="actions rv d3">
+        <a href="tel:0906686170" class="btn btn-red"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span data-i18n="cta_book">Gọi đặt bàn</span></a>
+        <a href="https://zalo.me/0906686170" target="_blank" rel="noopener" class="btn btn-ghost"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.8 2 11.5c0 2.4 1.2 4.6 3.1 6.1L4.5 21l3.9-2c1.1.3 2.3.5 3.6.5 5.5 0 10-3.8 10-8.5S17.5 3 12 3z"/></svg><span data-i18n="cta_zalo">Nhắn Zalo</span></a>
       </div>
     </div>
-    <div class="nd-photos">
-      <div class="main"><img src="assets/xmas-set-2.jpg" alt="Set Giáng Sinh BON – bò xếp hình cây thông trên đá nóng" width="1086" height="978"></div>
-      <div class="side"><img src="assets/xmas-set.jpg" alt="" loading="lazy"></div>
+  </div>
+  <div class="hero-ui"><span class="tag">170 Cống Quỳnh · Q.1</span><button class="play" type="button" data-i18n-aria="vid_play" aria-label="Phát video"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg></button><button class="snd" type="button" aria-pressed="false" data-i18n-aria="vid_sound" aria-label="Bật tiếng"><svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 4V5L8 9H4zm12.5 3 2.5-2.5-1.4-1.4-2.5 2.5-2.5-2.5-1.4 1.4 2.5 2.5-2.5 2.5 1.4 1.4 2.5-2.5 2.5 2.5 1.4-1.4z"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 4V5L8 9H4zm11.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM13 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg></button></div>
+</section>
+
+<!-- KHÔNG GIAN & KHÁCH
+     Ảnh: assets/space-1.jpg … space-9.jpg (rộng ~1600px, dưới 400 KB). Video nằm ở đầu trang.
+     Cỡ ô: t-big = ô lớn 2×2, t-tall = ô dọc, t-wide = ô ngang. Ảnh có class "extra" không hiện trong lưới,
+     chỉ xem được khi bấm "Xem thêm ảnh" (nằm cuối danh sách). Đổi ảnh: thay file cùng tên, giữ đúng width/height của ảnh mới. -->
+<section id="space">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow rv" data-i18n="sp_tag">Không gian & khách</span>
+      <h2 class="rv d1" data-i18n="sp_title">Một bàn đá nóng, <em>cả nhóm quây quần</em></h2>
+      <p class="rv d2" data-i18n="sp_sub">Hình ảnh thật tại quán 170 Cống Quỳnh, do khách và BON chụp.</p>
+    </div>
+    <div class="bento rv" data-group="space">
+      <figure class="ph t-big"><img src="assets/space-1.jpg" width="1600" height="1207" alt="Nhóm bạn quây quần bên bàn steak đá nóng tại BON" loading="lazy" draggable="false"><figcaption>170 Cống Quỳnh</figcaption></figure>
+      <figure class="ph t-tall"><img src="assets/space-7.jpg" width="1269" height="1365" alt="Nhân viên BON trò chuyện với khách" loading="lazy" draggable="false"></figure>
+      <figure class="ph t-tall"><img src="assets/space-2.jpg" width="1200" height="1600" alt="Không gian BON nhìn từ cửa vào, khách đang dùng bữa" loading="lazy" draggable="false"></figure>
+      <figure class="ph t-wide"><img src="assets/space-3.jpg" width="1600" height="1181" alt="Hai khách giơ ngón cái bên phần steak đá nóng" loading="lazy" draggable="false"></figure>
+      <figure class="ph t-tall"><img src="assets/space-4.jpg" width="1066" height="1600" alt="Nhân viên BON bưng khay phục vụ" loading="lazy" draggable="false"></figure>
+      <figure class="ph t-tall"><img src="assets/space-5.jpg" width="1066" height="1600" alt="Khách mỉm cười bên phần steak trên đá nóng" loading="lazy" draggable="false"></figure>
+      <figure class="ph t-wide more-tile"><img src="assets/space-6.jpg" width="1600" height="1066" alt="Đầu bếp BON trong bếp" loading="lazy" draggable="false"><span class="more-chip"><span data-i18n="sp_more">Xem thêm ảnh</span> · +2</span></figure>
+      <figure class="ph extra"><img src="assets/space-8.jpg" width="1066" height="1600" alt="Nhân viên BON chào khách tại bàn" loading="lazy" draggable="false"></figure>
+      <figure class="ph extra"><img src="assets/space-9.jpg" width="1066" height="1600" alt="Khách cắt miếng steak trên đá nóng" loading="lazy" draggable="false"></figure>
     </div>
   </div>
 </section>
 
-<section class="hero" id="about" style="padding:0">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="tag" data-i18n="hero_tag">Sizzling at your table</span>
-      <h2>Steak on Stone</h2>
-      <div class="sub" data-i18n="hero_sub">Bò & cá hồi nướng đá — xèo xèo ngay tại bàn!</div>
-      <p data-i18n="hero_desc">Miếng steak được đặt lên phiến đá nóng ngay trước mặt bạn. Bạn tự nướng tới đúng độ chín mình thích, miếng thịt vẫn nóng hổi và mọng nước tới miếng cuối cùng.</p>
-      <div class="actions">
-        <a href="#steak" class="btn btn-red" data-i18n="cta_menu">Xem thực đơn</a>
-        <a href="tel:0906686170" class="btn btn-cream" data-i18n="cta_book">Gọi đặt bàn</a>
-      </div>
-      <div class="hero-facts">
-        <div><b>99K</b><span data-i18n="fact_from">Steak chỉ từ</span></div>
-        <div><b>10h – 2h</b><span data-i18n="fact_hours">Mở cửa mỗi ngày</span></div>
-        <div><b>Q.1</b>170 Cống Quỳnh</div>
+<!-- ĐÁNH GIÁ 5 SAO
+     Mỗi review là một <article class="rcard">: chép nguyên văn lời khách (không sửa), đổi tên, chữ cái đầu và màu ô tròn.
+     Review dài quá 5 dòng sẽ tự cắt bớt cho các thẻ cao bằng nhau. Review Tripadvisor: đổi chữ "Google Maps" ở cuối thẻ thành "Tripadvisor".
+     Điểm Tripadvisor (5.0) ở huy hiệu phía trên: nhớ sửa nếu điểm thay đổi. -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow rv" data-i18n="rv_tag">Đánh giá 5★</span>
+      <h2 class="rv d1" data-i18n="rv_title">Khách nói gì <em>về BON</em></h2>
+      <p class="rv d2" data-i18n="rv_sub">Đánh giá thật của khách trên Google Maps và Tripadvisor.</p>
+      <div class="src rv d2"><a href="https://share.google/Hp2INnxARz1QRgZIe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Google Maps</a><a href="https://www.tripadvisor.com/Restaurant_Review-g293925-d34832690-Reviews-Bon_Steak_Steak_with_Hotstone-Ho_Chi_Minh_City.html" target="_blank" rel="noopener"><b>5.0</b><span class="stars">★★★★★</span>Tripadvisor</a></div>
+    </div>
+  </div>
+  <div class="car-viewport rv" id="rv-car" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Reviews">
+    <div class="car-track">
+      <article class="rcard">
+        <div class="rc-head"><span class="av" style="background:#c2185b" aria-hidden="true">Q</span><div><b>QTBAT-K19 Kiên Hoàng Bích Liên</b><small>5 reviews · 2 photos</small></div></div>
+        <div class="rc-stars" aria-label="5/5">★★★★★</div>
+        <p>đồ ăn tươi ngonn , steak mềm tan siuu xịn , nhân viên rất thân thiện nha mnggg 😋 quán mới mở ngay trung tâm quận 1 luôn , mọi thứ rất sạch sẽ và tươm tất 😋 chấm 100000 điểm luônn á</p>
+        <div class="rc-rate">Food 5 · Service 5 · Atmosphere 5</div>
+        <div class="rc-foot"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Google Maps</div>
+      </article>
+      <article class="rcard">
+        <div class="rc-head"><span class="av" style="background:#5e35b1" aria-hidden="true">Т</span><div><b>Татьяна Тимохина</b><small>5 reviews · 1 photo</small></div></div>
+        <div class="rc-stars" aria-label="5/5">★★★★★</div>
+        <p>We have eaten steaks here today. The quality is perfect. Interesting food serving when you can cook meat on a hot stone. The waiters are also friendly.</p>
+        <div class="rc-rate">Food 5 · Service 5 · Atmosphere 5</div>
+        <div class="rc-foot"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Google Maps</div>
+      </article>
+      <article class="rcard">
+        <div class="rc-head"><span class="av" style="background:#00897b" aria-hidden="true">M</span><div><b>Miguel Augusto</b><small>1 review</small></div></div>
+        <div class="rc-stars" aria-label="5/5">★★★★★</div>
+        <p>Amazing steak, perfect environment 👌🏻👌🏻</p>
+        <div class="rc-rate">Food 5 · Service 5 · Atmosphere 5</div>
+        <div class="rc-foot"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Google Maps</div>
+      </article>
+      <article class="rcard">
+        <div class="rc-head"><span class="av" style="background:#2e7d32" aria-hidden="true">Đ</span><div><b>Đoàn Thủy</b><small>Local Guide · 15 reviews · 8 photos</small></div></div>
+        <div class="rc-stars" aria-label="5/5">★★★★★</div>
+        <p>Đồ ăn ngon giá quá tốt so với giá ở khu vực này nèee<br>Bò siêu tender mềm mọng<br>Mực chiên rất ngon dai ngọt thịt<br>Đồ uống giá cũng phải chăng</p>
+        <div class="rc-rate">Food 5 · Service 5 · Atmosphere 5</div>
+        <div class="rc-foot"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Google Maps</div>
+      </article>
+      <article class="rcard">
+        <div class="rc-head"><span class="av" style="background:#ef6c00" aria-hidden="true">Q</span><div><b>Quỳnh Nguyễn Ngọc Khánh</b><small>4 reviews · 7 photos</small></div></div>
+        <div class="rc-stars" aria-label="5/5">★★★★★</div>
+        <p>Tui mê cái bò ngũ cốc ở đây lắm luôn ý. Bò mềm , mọng nước bao cuốn.<br>Nhớ ăn kèm mỳ ý sốt kem và bánh mì bơ tỏi nha m.n 🤩🤩 …</p>
+        <div class="rc-rate"></div>
+        <div class="rc-foot"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Google Maps</div>
+      </article>
+      <article class="rcard">
+        <div class="rc-head"><span class="av" style="background:#3949ab" aria-hidden="true">T</span><div><b>Theo Beardsley</b><small>3 reviews</small></div></div>
+        <div class="rc-stars" aria-label="5/5">★★★★★</div>
+        <p>Lovely atmosphere and welcoming staff</p>
+        <div class="rc-rate">Food 5 · Service 5 · Atmosphere 5</div>
+        <div class="rc-foot"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Google Maps</div>
+      </article>
+      <article class="rcard">
+        <div class="rc-head"><span class="av" style="background:#6d4c41" aria-hidden="true">P</span><div><b>Phạm Hoàng Yến</b><small>1 review · 3 photos</small></div></div>
+        <div class="rc-stars" aria-label="5/5">★★★★★</div>
+        <p>steak mềm, ngọt, khi nướng trên đá nghe tiếng xèo xèo rất là đã. mn nên tới thử …</p>
+        <div class="rc-rate"></div>
+        <div class="rc-foot"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Google Maps</div>
+      </article>
+      <article class="rcard">
+        <div class="rc-head"><span class="av" style="background:#2e7d32" aria-hidden="true">S</span><div><b>Shekoofeh Givechian</b><small>2 reviews</small></div></div>
+        <div class="rc-stars" aria-label="5/5">★★★★★</div>
+        <p>Great meal 😋</p>
+        <div class="rc-rate">Food 5 · Service 5 · Atmosphere 5</div>
+        <div class="rc-foot"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Google Maps</div>
+      </article>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="car-foot">
+      <div class="dots" aria-hidden="true"></div>
+      <div class="car-btns">
+        <button class="round car-prev" data-i18n-aria="car_prev" aria-label="Món trước"><svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="round car-next" data-i18n-aria="car_next" aria-label="Món sau"><svg viewBox="0 0 20 20"><path d="M7.5 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
     </div>
-    <div class="hero-wrap"><div class="mascot m-hero" aria-hidden="true"><img src="assets/mascot.svg" alt=""></div><div class="hero-img"><img src="assets/hero-steak.jpg" alt="Steak bò cắt khối nướng trên đá nóng với bơ" loading="lazy"></div></div>
+    <div class="rv-links">
+      <a class="btn btn-ghost" href="https://share.google/Hp2INnxARz1QRgZIe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span data-i18n="rv_more_g">Xem trên Google Maps</span></a>
+      <a class="btn btn-ghost" href="https://www.tripadvisor.com/Restaurant_Review-g293925-d34832690-Reviews-Bon_Steak_Steak_with_Hotstone-Ho_Chi_Minh_City.html" target="_blank" rel="noopener" data-optional-link><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><span data-i18n="rv_more_t">Xem trên Tripadvisor</span></a>
+    </div>
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true"><span>
-  STEAKMAS SEASON<i>●</i>STEAK ON STONE<i>●</i>SIZZLING AT YOUR TABLE<i>●</i>USDA CHOICE<i>●</i>FUJI BEEF<i>●</i>SALMON<i>●</i>
-  STEAKMAS SEASON<i>●</i>STEAK ON STONE<i>●</i>SIZZLING AT YOUR TABLE<i>●</i>USDA CHOICE<i>●</i>FUJI BEEF<i>●</i>SALMON<i>●</i>
-</span></div>
+<!-- 2. ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <span class="eyebrow rv" data-i18n="hero_tag">Sizzling at your table</span>
+    <h2 class="display rv d1">Steak on Stone</h2>
+    <div class="lead rv d1" data-i18n="hero_sub">Bò & cá hồi nướng đá — xèo xèo ngay tại bàn!</div>
+    <p class="desc rv d2" data-i18n="hero_desc">Miếng steak được đặt lên phiến đá nóng ngay trước mặt bạn. Bạn tự nướng tới đúng độ chín mình thích, miếng thịt vẫn nóng hổi và mọng nước tới miếng cuối cùng.</p>
+    <div class="actions rv d2">
+      <a href="#steak" class="btn btn-red" data-i18n="cta_menu">Xem thực đơn</a>
+      <a href="tel:0906686170" class="btn btn-ghost" data-i18n="cta_book">Gọi đặt bàn</a>
+    </div>
+    <div class="hero-photo rv">
+      <img src="assets/hero-steak.jpg" alt="Steak bò cắt khối nướng trên đá nóng với bơ" width="1178" height="1400" loading="lazy">
+      <div class="facts">
+        <div class="fact"><b>99K <span class="usd" data-vnd="99000"></span></b><span data-i18n="fact_from">Steak chỉ từ</span></div>
+        <div class="fact"><b>10h – 2h</b><span data-i18n="fact_hours">Mở cửa mỗi ngày</span></div>
+        <div class="fact"><b>Q.1</b><span>170 Cống Quỳnh</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="ticker" aria-hidden="true"><span>
+    STEAKMAS SEASON<i></i>STEAK ON STONE<i></i>SIZZLING AT YOUR TABLE<i></i>USDA CHOICE<i></i>FUJI BEEF<i></i>SALMON<i></i>
+    STEAKMAS SEASON<i></i>STEAK ON STONE<i></i>SIZZLING AT YOUR TABLE<i></i>USDA CHOICE<i></i>FUJI BEEF<i></i>SALMON<i></i>
+  </span></div>
+</section>
 
+<!-- 3. HOW -->
 <section id="how">
   <div class="wrap">
     <div class="head">
-      <span class="tag ghost" data-i18n="how_tag">Cách thưởng thức</span>
-      <h2 data-i18n="how_title">Ăn steak <em>trên đá</em> là sao?</h2>
+      <span class="eyebrow rv" data-i18n="how_tag">Cách thưởng thức</span>
+      <h2 class="rv d1" data-i18n="how_title">Ăn steak <em>trên đá</em> là sao?</h2>
     </div>
     <div class="steps">
-      <div class="step"><div class="n">01</div><h3 data-i18n="s1_t">Chọn thịt & size</h3><p data-i18n="s1_d">Bò Mỹ, bò Fuji, bò ngũ cốc hay cá hồi. Phần bò có 3 size S · M · L (100 – 200g).</p></div>
-      <div class="step"><div class="n">02</div><h3 data-i18n="s2_t">Đá nóng ra bàn</h3><p data-i18n="s2_d">Thịt được áp mặt rồi đặt lên phiến đá nóng, mang ra tận bàn và kêu xèo xèo.</p></div>
-      <div class="step"><div class="n">03</div><h3 data-i18n="s3_t">Chín theo ý bạn</h3><p data-i18n="s3_d">Lật trên đá tới độ chín bạn thích, từ tái tới chín kỹ, rồi chấm 1 trong 5 loại sốt nhà làm.</p></div>
+      <div class="step rv"><div class="n">01</div><h3 data-i18n="s1_t">Chọn thịt & size</h3><p data-i18n="s1_d">Bò Mỹ, bò Fuji, bò ngũ cốc hay cá hồi. Phần bò có 3 size S · M · L (100 – 200g).</p></div>
+      <div class="step rv d1"><div class="n">02</div><h3 data-i18n="s2_t">Đá nóng ra bàn</h3><p data-i18n="s2_d">Thịt được áp mặt rồi đặt lên phiến đá nóng, mang ra tận bàn và kêu xèo xèo.</p></div>
+      <div class="step rv d2"><div class="n">03</div><h3 data-i18n="s3_t">Chín theo ý bạn</h3><p data-i18n="s3_d">Lật trên đá tới độ chín bạn thích, từ tái tới chín kỹ, rồi chấm 1 trong 5 loại sốt nhà làm.</p></div>
     </div>
   </div>
 </section>
 
-<section class="steaks" id="steak">
+<!-- 4. STEAK — giá nằm trong nút data-price của từng thẻ -->
+<section id="steak" class="on-dark">
   <div class="wrap">
     <div class="head">
-      <span class="tag">01 · Steak on Stone</span>
-      <h2 data-i18n="steak_title">Bò & cá hồi nướng đá</h2>
-      <p data-i18n="steak_sub">Mỗi phần đều kèm salad, bánh mì và 1 trong 5 loại sốt.</p>
+      <span class="eyebrow rv" style="color:var(--gold)">01 · Steak on Stone</span>
+      <h2 class="rv d1" data-i18n="steak_title">Bò & cá hồi nướng đá</h2>
+      <p class="rv d2" data-i18n="steak_sub">Mỗi phần đều kèm salad, bánh mì và 1 trong 5 loại sốt.</p>
     </div>
-    <div class="cards">
+  </div>
+  <div class="car-viewport rv" id="car" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Steak">
+    <div class="car-track">
       <article class="card">
-        <div class="img"><img src="assets/stone-duo.jpg" alt="Bò Mỹ nướng đá" loading="lazy"></div>
+        <div class="img"><img src="assets/stone-duo.jpg" alt="Bò Mỹ nướng đá" width="755" height="470" loading="lazy" draggable="false"></div>
         <div class="body">
-          <div class="tags"><span class="tag">Best seller</span><span class="tag ghost">AAA / USDA Choice</span></div>
+          <div class="chips"><span class="chip hot">Best seller</span><span class="chip">AAA / USDA Choice</span></div>
           <h3 data-i18n="us_n">Bò Mỹ nướng đá</h3>
           <div class="alt" data-i18n="us_alt">Stone-grilled US Beef</div>
           <p data-i18n="us_d">Bò Mỹ đạt chuẩn AAA/USDA Choice. Thớ thịt mềm, thơm béo vượt trội và giữ trọn độ mọng nước trên đá nóng.</p>
-          <div class="sizes"><div><b>139K</b><small>S · 100G</small></div><div><b>189K</b><small>M · 150G</small></div><div><b>249K</b><small>L · 200G</small></div></div>
+          <div class="seg" role="group" aria-label="Size"><span class="seg-ind"></span>
+            <button aria-pressed="true"><b>139K</b><span class="usd" data-vnd="139000"></span><small>S · 100G</small></button><button aria-pressed="false"><b>189K</b><span class="usd" data-vnd="189000"></span><small>M · 150G</small></button><button aria-pressed="false"><b>249K</b><span class="usd" data-vnd="249000"></span><small>L · 200G</small></button>
+          </div>
         </div>
       </article>
       <article class="card">
-        <div class="img"><img src="assets/fuji-beef.jpg" alt="Bò Fuji nướng đá" loading="lazy"></div>
+        <div class="img"><img src="assets/fuji-beef.jpg" alt="Bò Fuji nướng đá" width="1200" height="750" loading="lazy" draggable="false"></div>
         <div class="body">
-          <div class="tags"><span class="tag">Chef's choice</span></div>
+          <div class="chips"><span class="chip hot">Chef's choice</span></div>
           <h3 data-i18n="fuji_n">Bò Fuji nướng đá</h3>
           <div class="alt" data-i18n="fuji_alt">Stone-grilled Fuji Beef · Chuck eye</div>
           <p data-i18n="fuji_d">Lõi vai bò Úc nhập khẩu, vân mỡ đan xen. Gặp đá nóng, mỡ tan chảy cho miếng thịt mềm và mọng nước nhất.</p>
-          <div class="sizes"><div><b>139K</b><small>S · 100G</small></div><div><b>169K</b><small>M · 150G</small></div><div><b>219K</b><small>L · 200G</small></div></div>
+          <div class="seg" role="group" aria-label="Size"><span class="seg-ind"></span>
+            <button aria-pressed="true"><b>139K</b><span class="usd" data-vnd="139000"></span><small>S · 100G</small></button><button aria-pressed="false"><b>169K</b><span class="usd" data-vnd="169000"></span><small>M · 150G</small></button><button aria-pressed="false"><b>219K</b><span class="usd" data-vnd="219000"></span><small>L · 200G</small></button>
+          </div>
         </div>
       </article>
       <article class="card">
-        <div class="img"><img src="assets/grain-beef.jpg" alt="Bò ngũ cốc nướng đá" loading="lazy"></div>
+        <div class="img"><img src="assets/grain-beef.jpg" alt="Bò ngũ cốc nướng đá" width="1200" height="750" loading="lazy" draggable="false"></div>
         <div class="body">
-          <div class="tags"><span class="tag">Best value</span></div>
+          <div class="chips"><span class="chip hot">Best value</span></div>
           <h3 data-i18n="grain_n">Bò ngũ cốc nướng đá</h3>
           <div class="alt" data-i18n="grain_alt">Stone-grilled Grain-fed Beef</div>
           <p data-i18n="grain_d">Bò ăn ngũ cốc nhập khẩu, thịt mềm mọng với vân mỡ đan xen. Lựa chọn vừa túi tiền cho một bữa steak trọn vị.</p>
-          <div class="sizes"><div><b>99K</b><small>S · 100G</small></div><div><b>139K</b><small>M · 150G</small></div><div><b>189K</b><small>L · 200G</small></div></div>
+          <div class="seg" role="group" aria-label="Size"><span class="seg-ind"></span>
+            <button aria-pressed="true"><b>99K</b><span class="usd" data-vnd="99000"></span><small>S · 100G</small></button><button aria-pressed="false"><b>139K</b><span class="usd" data-vnd="139000"></span><small>M · 150G</small></button><button aria-pressed="false"><b>189K</b><span class="usd" data-vnd="189000"></span><small>L · 200G</small></button>
+          </div>
         </div>
       </article>
       <article class="card">
-        <div class="img"><img src="assets/salmon.jpg" alt="Steak cá hồi nướng đá" loading="lazy"></div>
+        <div class="img"><img src="assets/salmon.jpg" alt="Steak cá hồi nướng đá" width="1200" height="750" loading="lazy" draggable="false"></div>
         <div class="body">
-          <div class="tags"><span class="tag">Recommended</span></div>
+          <div class="chips"><span class="chip hot">Recommended</span></div>
           <h3 data-i18n="sal_n">Steak cá hồi nướng đá</h3>
           <div class="alt" data-i18n="sal_alt">Stone-grilled Salmon Steak</div>
           <p data-i18n="sal_d">Phi lê cá hồi áp trên đá nóng. Mặt ngoài săn giòn, bên trong hồng mềm, ngọt thịt.</p>
-          <div class="sizes one"><div><b>159K</b><small data-i18n="portion">MỘT PHẦN</small></div></div>
+          <div class="seg one"><span class="seg-ind"></span>
+            <button aria-pressed="true" tabindex="-1"><b>159K</b><span class="usd" data-vnd="159000"></span><small data-i18n="portion">MỘT PHẦN</small></button>
+          </div>
         </div>
       </article>
     </div>
+  </div>
+  <div class="wrap">
+    <div class="car-foot">
+      <div class="dots" aria-hidden="true"></div>
+      <div class="car-btns">
+        <button class="round car-prev" id="car-prev" data-i18n-aria="car_prev" aria-label="Món trước"><svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="round car-next" id="car-next" data-i18n-aria="car_next" aria-label="Món sau"><svg viewBox="0 0 20 20"><path d="M7.5 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
     <p class="incl" data-i18n="incl">Kèm salad · bánh mì · 1 trong 5 loại sốt · Giá tính bằng nghìn đồng (K = 1.000đ)</p>
+    <p class="usd-note"></p>
   </div>
 </section>
 
+<!-- 5. SAUCE + DONENESS -->
 <section id="sauce">
   <div class="wrap">
     <div class="head">
-      <span class="tag ghost">Signature sauces</span>
-      <h2 data-i18n="sauce_title">5 loại sốt <em>nhà làm</em></h2>
-      <p data-i18n="sauce_sub">Nước sốt được hầm từ xương bò suốt 2 ngày để có vị ngọt tự nhiên. Mỗi phần steak được chọn 1 trong 5 loại sốt.</p>
+      <span class="eyebrow rv">Signature sauces</span>
+      <h2 class="rv d1" data-i18n="sauce_title">5 loại sốt <em>nhà làm</em></h2>
+      <p class="rv d2" data-i18n="sauce_sub">Nước sốt được hầm từ xương bò suốt 2 ngày để có vị ngọt tự nhiên. Mỗi phần steak được chọn 1 trong 5 loại sốt.</p>
     </div>
-    <div class="sauce-grid">
-      <div class="sauce"><div class="dot" style="background:#2b1d14"></div><h3 data-i18n="sc1_n">Tiêu đen</h3><p data-i18n="sc1_d">Tiêu đen xay thô, thơm nồng, cay ấm.</p></div>
-      <div class="sauce"><div class="dot" style="background:#f3c969"></div><h3 data-i18n="sc2_n">Phô mai hải sản</h3><p data-i18n="sc2_d">Phô mai béo ngậy quyện cùng hải sản.</p></div>
-      <div class="sauce"><div class="dot" style="background:#9a6a43"></div><h3 data-i18n="sc3_n">Nấm</h3><p data-i18n="sc3_d">Nấm thơm, sốt sánh mịn, đậm đà.</p></div>
-      <div class="sauce"><div class="dot" style="background:#7a1e0c"></div><h3>BBQ</h3><p data-i18n="sc4_d">Ngọt dịu, thơm mùi khói, đậm vị.</p></div>
-      <div class="sauce"><div class="dot" style="background:#e3a826"></div><h3 data-i18n="sc5_n">Mù tạt mật ong</h3><p data-i18n="sc5_d">Mật ong ngọt dịu, mù tạt cay nhẹ.</p></div>
+    <div class="sauces">
+      <div class="sauce rv"><div class="dot" style="background:#2b1d14"></div><h3 data-i18n="sc1_n">Tiêu đen</h3><p data-i18n="sc1_d">Tiêu đen xay thô, thơm nồng, cay ấm.</p></div>
+      <div class="sauce rv d1"><div class="dot" style="background:#f3c969"></div><h3 data-i18n="sc2_n">Phô mai hải sản</h3><p data-i18n="sc2_d">Phô mai béo ngậy quyện cùng hải sản.</p></div>
+      <div class="sauce rv d1"><div class="dot" style="background:#9a6a43"></div><h3 data-i18n="sc3_n">Nấm</h3><p data-i18n="sc3_d">Nấm thơm, sốt sánh mịn, đậm đà.</p></div>
+      <div class="sauce rv d2"><div class="dot" style="background:#7a1e0c"></div><h3>BBQ</h3><p data-i18n="sc4_d">Ngọt dịu, thơm mùi khói, đậm vị.</p></div>
+      <div class="sauce rv d2"><div class="dot" style="background:#e3a826"></div><h3 data-i18n="sc5_n">Mù tạt mật ong</h3><p data-i18n="sc5_d">Mật ong ngọt dịu, mù tạt cay nhẹ.</p></div>
     </div>
-    <p class="sauce-note" data-i18n="sauce_extra">Thêm sốt: <b>20.000đ / phần</b></p>
-    <div class="doneness">
-      <div style="background:#8e0f2a"><b>BLUE</b><span data-i18n="d1">Tái sống</span></div>
-      <div style="background:#b3172b"><b>RARE</b><span data-i18n="d2">Tái</span></div>
-      <div style="background:#c8402f"><b>MEDIUM RARE</b><span data-i18n="d3">Tái chín</span></div>
-      <div style="background:#b8613e"><b>MEDIUM</b><span data-i18n="d4">Chín vừa</span></div>
-      <div style="background:#8a5a3c"><b>MEDIUM WELL</b><span data-i18n="d5">Chín tới</span></div>
-      <div style="background:#5a3a26"><b>WELL DONE</b><span data-i18n="d6">Chín kỹ</span></div>
+    <p class="sauce-note"><span data-i18n="sauce_extra">Thêm sốt: <b>20.000đ / phần</b></span> <span class="usd" data-vnd="20000"></span></p>
+
+    <div class="done rv">
+      <div class="slice" aria-hidden="true"><div></div></div>
+      <div>
+        <h3 data-i18n="dn_title">Bạn thích chín tới đâu?</h3>
+        <div class="readout" aria-hidden="true"><b id="dn-en">MEDIUM RARE</b><span id="dn-local">Tái chín</span></div>
+        <div class="hint" data-i18n="dn_hint">Kéo nút để xem từng độ chín</div>
+        <div class="dn" id="dn">
+          <div class="dn-track"></div>
+          <div class="dn-knob" role="slider" tabindex="0" aria-valuemin="1" aria-valuemax="6" aria-valuenow="3" aria-label="Doneness"></div>
+        </div>
+        <ul class="dn-ticks">
+          <li><b>BLUE</b><span data-i18n="d1">Tái sống</span></li>
+          <li><b>RARE</b><span data-i18n="d2">Tái</span></li>
+          <li><b>MEDIUM RARE</b><span data-i18n="d3">Tái chín</span></li>
+          <li><b>MEDIUM</b><span data-i18n="d4">Chín vừa</span></li>
+          <li><b>MEDIUM WELL</b><span data-i18n="d5">Chín tới</span></li>
+          <li><b>WELL DONE</b><span data-i18n="d6">Chín kỹ</span></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="more" id="menu">
-  <div class="mascot m-menu" aria-hidden="true"><img src="assets/mascot.svg" alt="" loading="lazy"></div>
+<!-- 6. MENU -->
+<section id="menu">
   <div class="wrap">
     <div class="head">
-      <span class="tag ghost" data-i18n="nav_menu">Thực đơn</span>
-      <h2 data-i18n="more_title">Ăn kèm cho <em>đã</em></h2>
+      <span class="eyebrow rv" data-i18n="nav_menu">Thực đơn</span>
+      <h2 class="rv d1" data-i18n="more_title">Ăn kèm cho <em>đã</em></h2>
     </div>
     <div class="menu-cols">
-      <div class="group">
+      <div class="group rv">
         <h3 data-i18n="g_pasta">Mì Ý bỏ lò</h3>
-        <div class="row"><img src="assets/pasta-bolognese.jpg" alt="Mì Ý bỏ lò phô mai bò bằm" loading="lazy"><div class="t"><b data-i18n="pa1_n">Mì Ý bỏ lò phô mai bò bằm</b><span data-i18n="pa1_d">Sốt bò bằm cà chua, phủ phô mai nướng, dọn trong nồi đất</span></div><div class="p">79K</div></div>
-        <div class="row"><img src="assets/pasta-seafood.jpg" alt="Mì Ý bỏ lò phô mai hải sản" loading="lazy"><div class="t"><b><span data-i18n="pa2_n">Mì Ý bỏ lò phô mai hải sản</span> <span class="rec">HOT</span></b><span data-i18n="pa2_d">Sốt kem béo cùng hải sản, phô mai nướng xém mặt</span></div><div class="p">139K</div></div>
+        <div class="list">
+          <div class="row"><img src="assets/pasta-bolognese.jpg" alt="Mì Ý bỏ lò phô mai bò bằm" width="360" height="360" loading="lazy"><div class="t"><b data-i18n="pa1_n">Mì Ý bỏ lò phô mai bò bằm</b><span data-i18n="pa1_d">Sốt bò bằm cà chua, phủ phô mai nướng, dọn trong nồi đất</span></div><div class="p">79K<span class="usd" data-vnd="79000"></span></div></div>
+          <div class="row"><img src="assets/pasta-seafood.jpg" alt="Mì Ý bỏ lò phô mai hải sản" width="360" height="360" loading="lazy"><div class="t"><b><span data-i18n="pa2_n">Mì Ý bỏ lò phô mai hải sản</span><span class="rec">HOT</span></b><span data-i18n="pa2_d">Sốt kem béo cùng hải sản, phô mai nướng xém mặt</span></div><div class="p">139K<span class="usd" data-vnd="139000"></span></div></div>
+        </div>
       </div>
-      <div class="group">
+      <div class="group rv d1">
         <h3 data-i18n="g_sides">Món ăn kèm</h3>
-        <div class="row"><img src="assets/fries.jpg" alt="Khoai tây chiên" loading="lazy"><div class="t"><b data-i18n="sd1_n">Khoai tây chiên</b><span data-i18n="sd1_d">Chiên vàng giòn, kèm sốt cà chua</span></div><div class="p">49K</div></div>
-        <div class="row"><img src="assets/squid.jpg" alt="Mực chiên xù" loading="lazy"><div class="t"><b><span data-i18n="sd2_n">Mực chiên xù</span> <span class="rec">HOT</span></b><span data-i18n="sd2_d">Mực tiêu tươi nguyên con, không dùng mực đông lạnh</span></div><div class="p">79K</div></div>
-        <div class="row"><img src="assets/toast.jpg" alt="Bánh mì nướng bơ tỏi" loading="lazy"><div class="t"><b data-i18n="sd3_n">Bánh mì nướng bơ tỏi</b><span data-i18n="sd3_d">Bánh mì tươi nướng bơ tỏi thơm lừng</span></div><div class="p">39K</div></div>
+        <div class="list">
+          <div class="row"><img src="assets/fries.jpg" alt="Khoai tây chiên" width="360" height="360" loading="lazy"><div class="t"><b data-i18n="sd1_n">Khoai tây chiên</b><span data-i18n="sd1_d">Chiên vàng giòn, kèm sốt cà chua</span></div><div class="p">49K<span class="usd" data-vnd="49000"></span></div></div>
+          <div class="row"><img src="assets/squid.jpg" alt="Mực chiên xù" width="360" height="360" loading="lazy"><div class="t"><b><span data-i18n="sd2_n">Mực chiên xù</span><span class="rec">HOT</span></b><span data-i18n="sd2_d">Mực tiêu tươi nguyên con, không dùng mực đông lạnh</span></div><div class="p">79K<span class="usd" data-vnd="79000"></span></div></div>
+          <div class="row"><img src="assets/toast.jpg" alt="Bánh mì nướng bơ tỏi" width="360" height="360" loading="lazy"><div class="t"><b data-i18n="sd3_n">Bánh mì nướng bơ tỏi</b><span data-i18n="sd3_d">Bánh mì tươi nướng bơ tỏi thơm lừng</span></div><div class="p">39K<span class="usd" data-vnd="39000"></span></div></div>
+        </div>
       </div>
-      <div class="group">
+      <div class="group rv">
         <h3 data-i18n="g_salad">Salad</h3>
-        <div class="row"><img src="assets/salad.jpg" alt="Salad" loading="lazy"><div class="t"><b data-i18n="sl1_n">Salad dầu dấm</b><span data-i18n="sl1_d">Chua thanh, nhẹ nhàng, cân bằng vị cho phần steak</span></div><div class="p">39K</div></div>
-        <div class="row"><div class="t"><b data-i18n="sl2_n">Salad mè rang</b><span data-i18n="sl2_d">Sốt mè rang béo bùi, thơm nhẹ</span></div><div class="p">39K</div></div>
+        <div class="list">
+          <div class="row"><img src="assets/salad.jpg" alt="Salad" width="360" height="360" loading="lazy"><div class="t"><b data-i18n="sl1_n">Salad dầu dấm</b><span data-i18n="sl1_d">Chua thanh, nhẹ nhàng, cân bằng vị cho phần steak</span></div><div class="p">39K<span class="usd" data-vnd="39000"></span></div></div>
+          <div class="row"><div class="t"><b data-i18n="sl2_n">Salad mè rang</b><span data-i18n="sl2_d">Sốt mè rang béo bùi, thơm nhẹ</span></div><div class="p">39K<span class="usd" data-vnd="39000"></span></div></div>
+        </div>
       </div>
-      <div class="group">
+      <div class="group rv d1">
         <h3 data-i18n="g_drinks">Đồ uống</h3>
-        <div class="row dk-row"><span class="dk" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 11h13v14a3 3 0 0 1-3 3h-7a3 3 0 0 1-3-3z" fill="#f5b52e" stroke="#351500" stroke-width="1.8"/><path d="M21 14h3a2.5 2.5 0 0 1 2.5 2.5v3A2.5 2.5 0 0 1 24 22h-3" fill="none" stroke="#351500" stroke-width="1.8"/><path d="M7 11.5c-1.5-3 1-6 4-5 1-2.5 5-2.5 6 0 3-1 5.5 2 4 5z" fill="#fff" stroke="#351500" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 16v8M16.5 16v8" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".8"/></svg></span><div class="t"><b data-i18n="dr1">Bia Huda / Bia Tiger (lon)</b></div><div class="p">35K</div></div>
-        <div class="row dk-row"><span class="dk" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M10 6.5h12l1 2.5v16l-1 2.5H10l-1-2.5V9z" fill="#e81700" stroke="#351500" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 9.5h14M9 24.5h14" stroke="#351500" stroke-width="1.6"/><path d="M9.5 15.5c3-2 6 2 13-1v4c-7 3-10-1-13 1z" fill="#fff"/><path d="M14 4.5h4" stroke="#351500" stroke-width="1.8" stroke-linecap="round"/></svg></span><div class="t"><b data-i18n="dr2">Pepsi · Pepsi Zero · 7 Up · Mirinda (lon)</b></div><div class="p">30K</div></div>
-        <div class="row dk-row"><span class="dk" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 9h16l-2 18H10z" fill="#e8f6ff" stroke="#351500" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 14h14l-1.5 13h-11z" fill="#c9ecff"/><circle cx="13" cy="20" r="1.1" fill="#fff" stroke="#351500" stroke-width=".9"/><circle cx="17.5" cy="23" r=".9" fill="#fff" stroke="#351500" stroke-width=".9"/><circle cx="16" cy="17" r=".8" fill="#fff" stroke="#351500" stroke-width=".8"/><circle cx="19" cy="19.5" r="1.6" fill="#5a4fcf" stroke="#351500" stroke-width="1"/><path d="M24.5 4.5a5.5 5.5 0 0 0-7.6 7.6z" fill="#ffe24d" stroke="#351500" stroke-width="1.6" stroke-linejoin="round"/><path d="M23 6l-4 4M20.5 5l-.5 5" stroke="#d9b400" stroke-width="1"/><path d="M14 9 18 3" stroke="#351500" stroke-width="1.8" stroke-linecap="round"/></svg></span><div class="t"><b data-i18n="dr3">Soda chanh / việt quất</b></div><div class="p">35K</div></div>
-        <div class="row dk-row"><span class="dk" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 17c0 6 5 10 11 10s11-4 11-10c0-6-5-10-11-10S5 11 5 17z" fill="#6cbf3c" stroke="#351500" stroke-width="1.8"/><path d="M7.5 13.5c2.5 1.6 5.4 2.4 8.5 2.4s6-.8 8.5-2.4" fill="none" stroke="#351500" stroke-width="1.5"/><ellipse cx="16" cy="11.5" rx="4.5" ry="2.2" fill="#fff8e6" stroke="#351500" stroke-width="1.5"/><path d="M17 11.5 22 2.5h3.5" fill="none" stroke="#e81700" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 20c1.5 2 3.5 3 6 3" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".7"/></svg></span><div class="t"><b data-i18n="dr4">Dừa tươi</b></div><div class="p">30K</div></div>
-        <div class="row dk-row"><span class="dk" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="13" y="3" width="6" height="3.5" rx="1" fill="#2a7de1" stroke="#351500" stroke-width="1.6"/><path d="M13.5 6.5h5c0 2 3.5 3 3.5 6V26a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2V12.5c0-3 3.5-4 3.5-6z" fill="#dff1ff" stroke="#351500" stroke-width="1.8" stroke-linejoin="round"/><rect x="10" y="15" width="12" height="6" fill="#2a7de1" stroke="#351500" stroke-width="1.4"/><path d="M16 16.4c-1.4 1.8-1.4 3.2 0 3.4 1.4-.2 1.4-1.6 0-3.4z" fill="#fff"/></svg></span><div class="t"><b data-i18n="dr5">Nước suối Aquafina</b></div><div class="p">20K</div></div>
-        <div class="row dk-row"><span class="dk" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 7h16l-2 20H10z" fill="#fff3e0" stroke="#351500" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.8 12h14.4l-1.6 15h-11.2z" fill="#c9792b"/><rect x="11" y="13.5" width="5" height="5" rx="1" fill="#fff" fill-opacity=".85" stroke="#351500" stroke-width="1" transform="rotate(-10 13.5 16)"/><rect x="16.5" y="16.5" width="4.5" height="4.5" rx="1" fill="#fff" fill-opacity=".85" stroke="#351500" stroke-width="1" transform="rotate(12 18.7 18.7)"/><path d="M20 9 23 2.5" stroke="#e81700" stroke-width="2" stroke-linecap="round"/></svg></span><div class="t"><b data-i18n="dr6">Trà đá</b></div><div class="p">10K</div></div>
+        <div class="list">
+          <div class="row"><span class="dk pic" aria-hidden="true"><img src="assets/drink-huda.png" alt="" width="87" height="160" loading="lazy"></span><div class="t"><b data-i18n="dr1">Bia Huda / Bia Tiger (lon)</b></div><div class="p">35K<span class="usd" data-vnd="35000"></span></div></div>
+          <div class="row"><span class="dk pic" aria-hidden="true"><img src="assets/drink-pepsico.png" alt="" width="208" height="160" loading="lazy"></span><div class="t"><b data-i18n="dr2">Pepsi · Pepsi Zero · 7 Up · Mirinda (lon)</b></div><div class="p">30K<span class="usd" data-vnd="30000"></span></div></div>
+          <div class="row"><span class="dk photo" aria-hidden="true"><img src="assets/drink-soda.jpg" alt="" width="256" height="224" loading="lazy"></span><div class="t"><b data-i18n="dr3">Soda chanh / việt quất</b></div><div class="p">35K<span class="usd" data-vnd="35000"></span></div></div>
+          <div class="row"><span class="dk photo" aria-hidden="true"><img src="assets/drink-coconut.jpg" alt="" width="256" height="224" loading="lazy"></span><div class="t"><b data-i18n="dr4">Dừa tươi</b></div><div class="p">30K<span class="usd" data-vnd="30000"></span></div></div>
+          <div class="row"><span class="dk pic" aria-hidden="true"><img src="assets/drink-aquafina.png" alt="" width="56" height="160" loading="lazy"></span><div class="t"><b data-i18n="dr5">Nước suối Aquafina</b></div><div class="p">20K<span class="usd" data-vnd="20000"></span></div></div>
+          <div class="row"><span class="dk photo" aria-hidden="true"><img src="assets/drink-tea.jpg" alt="" width="256" height="224" loading="lazy"></span><div class="t"><b data-i18n="dr6">Trà đá</b></div><div class="p">10K<span class="usd" data-vnd="10000"></span></div></div>
+        </div>
       </div>
+    <p class="usd-note"></p>
     </div>
   </div>
 </section>
 
+<!-- 7. VISIT -->
 <section id="visit">
   <div class="wrap">
-    <img class="v-badge" src="assets/badge.svg" alt="BON · Steak on Stone · Steak &amp; Grill" loading="lazy" width="388" height="400">
     <div class="head">
-      <span class="tag ghost" data-i18n="visit_tag">Ghé BON</span>
-      <h2 data-i18n="visit_title">Hẹn bạn ở <em>Cống Quỳnh</em></h2>
+      <span class="eyebrow rv" data-i18n="visit_tag">Ghé BON</span>
+      <h2 class="rv d1" data-i18n="visit_title">Hẹn bạn ở <em>Cống Quỳnh</em></h2>
     </div>
     <div class="visit-grid">
-      <div class="visit-card">
-        <div class="m-bubble" data-i18n="m_hi">Ghé BON nha!</div><div class="mascot m-visit" aria-hidden="true"><img src="assets/mascot.svg" alt="" loading="lazy"></div>
+      <div class="visit-card rv">
+        <img class="mascot" src="assets/mascot.svg" alt="" aria-hidden="true" loading="lazy">
+        <div class="bubble" data-i18n="m_hi">Ghé BON nha!</div>
         <h3>BON · Steak on Stone</h3>
         <div><div class="lbl" data-i18n="lbl_addr">Địa chỉ</div><div class="val">170 Cống Quỳnh, P. Bến Thành, Q.1, TP. Hồ Chí Minh</div></div>
         <div><div class="lbl" data-i18n="lbl_hours">Giờ mở cửa</div><div class="val" data-i18n="val_hours">Mỗi ngày 10:00 – 02:00 (sáng hôm sau)</div></div>
         <div><div class="lbl" data-i18n="lbl_phone">Hotline / Zalo đặt bàn</div><div class="val"><a href="tel:0906686170">0906 686 170</a></div></div>
-        <div><div class="lbl" data-i18n="lbl_follow">Theo dõi BON</div><div class="social" style="margin-top:6px"><a class="soc fb" href="https://www.facebook.com/profile.php?id=61596245261154" target="_blank" rel="noopener" aria-label="Facebook BON Steak" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></svg></a><a class="soc tt" href="https://www.tiktok.com/@bongbanbo170" target="_blank" rel="noopener" aria-label="TikTok @bongbanbo170" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div></div>
-        <div class="btns">
-          <a href="tel:0906686170" class="btn btn-cream">📞 <span data-i18n="cta_call">Gọi ngay</span></a>
-          <a href="https://zalo.me/0906686170" target="_blank" rel="noopener" class="btn btn-cream">💬 Zalo</a>
-          <a href="https://www.google.com/maps/search/?api=1&query=Bon+Steak+Hotstone+Steak+170+C%E1%BB%91ng+Qu%E1%BB%B3nh" target="_blank" rel="noopener" class="btn btn-cream">📍 <span data-i18n="cta_dir">Chỉ đường</span></a>
+        <div><div class="lbl" data-i18n="lbl_follow">Theo dõi BON</div>
+          <div class="social"><a class="soc" href="https://www.facebook.com/profile.php?id=61596245261154" target="_blank" rel="noopener" aria-label="Facebook BON Steak" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></svg></a><a class="soc" href="https://www.tiktok.com/@bongbanbo170" target="_blank" rel="noopener" aria-label="TikTok @bongbanbo170" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div>
+        </div>
+        <div class="actions">
+          <a href="tel:0906686170" class="btn btn-red"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span data-i18n="cta_call">Gọi ngay</span></a>
+          <a href="https://zalo.me/0906686170" target="_blank" rel="noopener" class="btn btn-ghost"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.8 2 11.5c0 2.4 1.2 4.6 3.1 6.1L4.5 21l3.9-2c1.1.3 2.3.5 3.6.5 5.5 0 10-3.8 10-8.5S17.5 3 12 3z"/></svg>Zalo</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Bon+Steak+Hotstone+Steak+170+C%E1%BB%91ng+Qu%E1%BB%B3nh" target="_blank" rel="noopener" class="btn btn-ghost"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span data-i18n="cta_dir">Chỉ đường</span></a>
         </div>
       </div>
-      <div class="map">
+      <div class="map rv d1">
         <iframe title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
           src="https://www.google.com/maps?q=Bon+Steak+-+Hotstone+Steak,+170+C%E1%BB%91ng+Qu%E1%BB%B3nh,+B%E1%BA%BFn+Th%C3%A0nh,+H%E1%BB%93+Ch%C3%AD+Minh&output=embed"></iframe>
       </div>
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="wrap">
-    <img src="assets/logo-white.svg" alt="BON Steak on Stone">
-    <div class="social"><a class="soc fb" href="https://www.facebook.com/profile.php?id=61596245261154" target="_blank" rel="noopener" aria-label="Facebook BON Steak" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></svg></a><a class="soc tt" href="https://www.tiktok.com/@bongbanbo170" target="_blank" rel="noopener" aria-label="TikTok @bongbanbo170" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div>
+    <img src="assets/logo-white.svg" alt="BON Steak on Stone" loading="lazy">
+    <div class="social"><a class="soc" href="https://www.facebook.com/profile.php?id=61596245261154" target="_blank" rel="noopener" aria-label="Facebook BON Steak" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></svg></a><a class="soc" href="https://www.tiktok.com/@bongbanbo170" target="_blank" rel="noopener" aria-label="TikTok @bongbanbo170" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div>
     <p>170 Cống Quỳnh, P. Bến Thành, Q.1 · <a href="tel:0906686170">0906 686 170</a> · <span data-i18n="foot_hours">Mở cửa 10:00 – 02:00 mỗi ngày</span></p>
     <p style="margin-top:8px">© 2026 BON · Steak on Stone · bonsteak.com</p>
   </div>
 </footer>
 
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo" hidden>
+  <div class="lb-scrim"></div>
+  <img class="lb-img" alt="" draggable="false">
+  <div class="lb-ui">
+    <button class="lb-close" data-i18n-aria="lb_close" aria-label="Đóng"><svg viewBox="0 0 20 20"><path d="M5 5l10 10M15 5 5 15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    <button class="lb-prev" data-i18n-aria="car_prev" aria-label="Món trước"><svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lb-next" data-i18n-aria="car_next" aria-label="Món sau"><svg viewBox="0 0 20 20"><path d="M7.5 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="lb-count"></div>
+  </div>
+</div>
+
 <div class="fab">
-  <a class="call" href="tel:0906686170">📞 <span data-i18n="cta_book">Gọi đặt bàn</span></a>
-  <a class="zalo" href="https://zalo.me/0906686170" target="_blank" rel="noopener">💬 Zalo</a>
+  <a class="btn btn-red call" href="tel:0906686170"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span data-i18n="cta_book">Gọi đặt bàn</span></a>
+  <a class="btn btn-ghost zalo" href="https://zalo.me/0906686170" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.8 2 11.5c0 2.4 1.2 4.6 3.1 6.1L4.5 21l3.9-2c1.1.3 2.3.5 3.6.5 5.5 0 10-3.8 10-8.5S17.5 3 12 3z"/></svg>Zalo</a>
 </div>
 
 <script>
+/* ================= Bản dịch (giữ nguyên cách làm cũ: sửa tiếng Việt trong HTML, bản dịch ở đây) ================= */
 const T = {
 en:{
+ dn_title:"How do you like it?",dn_hint:"Drag the handle to see each level",car_prev:"Previous",car_next:"Next",
+ nav_space:"Space",nav_reviews:"Reviews",sp_tag:"Space & guests",sp_title:"One hot stone, <em>the whole table gathered</em>",sp_sub:"Real moments at 170 Cong Quynh, captured by our guests and team.",slot_space:"Restaurant photo",slot_guest:"Guest photo",
+ rv_tag:"5★ reviews",rv_title:"What guests <em>say about BON</em>",rv_sub:"Real reviews from our guests on Google Maps and Tripadvisor.",slot_rv_g:"Google Maps review screenshot",slot_rv_t:"Tripadvisor review screenshot",rv_more_g:"See on Google Maps",rv_more_t:"See on Tripadvisor",lb_close:"Close",sp_more:"More photos",vid_sound:"Turn sound on",vid_play:"Play video",
  nav_new:"Seasonal",nav_steak:"Steak",nav_sauce:"Sauces",nav_menu:"Menu",nav_visit:"Find us",
  nd_tag:"Seasonal · Every season, its own flavor",nd_sub:"Christmas Set — a beef Christmas tree on hot stone",
  nd_desc:"Tender slices of beef arranged into a Christmas tree with red, yellow and green bell peppers and a star on top. Served sizzling on a hot stone at your table, with herb butter, salad and bread.",
@@ -568,6 +994,9 @@ en:{
  lbl_phone:"Hotline / Zalo",lbl_follow:"Follow BON",foot_hours:"Open daily 10:00 AM – 2:00 AM"
 },
 ko:{
+ dn_title:"굽기는 어떻게 할까요?",dn_hint:"핸들을 끌어 굽기 단계를 확인하세요",car_prev:"이전",car_next:"다음",
+ nav_space:"매장",nav_reviews:"리뷰",sp_tag:"매장 & 손님",sp_title:"뜨거운 돌판 하나에 <em>모두 함께</em>",sp_sub:"꽁꾸인 170번지 매장에서 손님과 BON이 직접 찍은 사진입니다.",slot_space:"매장 사진",slot_guest:"손님 사진",
+ rv_tag:"5★ 리뷰",rv_title:"손님들이 말하는 <em>BON</em>",rv_sub:"Google 지도와 트립어드바이저의 실제 손님 리뷰입니다.",slot_rv_g:"Google 지도 리뷰 캡처",slot_rv_t:"트립어드바이저 리뷰 캡처",rv_more_g:"Google 지도에서 보기",rv_more_t:"트립어드바이저에서 보기",lb_close:"닫기",sp_more:"사진 더 보기",vid_sound:"소리 켜기",vid_play:"동영상 재생",
  nav_new:"시즌 메뉴",nav_steak:"스테이크",nav_sauce:"소스",nav_menu:"메뉴",nav_visit:"오시는 길",
  nd_tag:"시즌 메뉴 · 제철엔 제철 음식",nd_sub:"크리스마스 세트 — 뜨거운 돌 위의 소고기 트리",
  nd_desc:"부드러운 소고기를 빨강·노랑·초록 파프리카와 함께 크리스마스 트리 모양으로 담고 꼭대기에 별을 올렸어요. 테이블에서 지글지글 뜨거운 돌판에 허브 버터, 샐러드, 빵과 함께 제공됩니다.",
@@ -601,6 +1030,9 @@ ko:{
  lbl_phone:"예약 전화 / Zalo",lbl_follow:"BON 팔로우",foot_hours:"매일 오전 10시 – 새벽 2시 영업"
 },
 zh:{
+ dn_title:"您喜欢几分熟？",dn_hint:"拖动滑块查看各种熟度",car_prev:"上一个",car_next:"下一个",
+ nav_space:"环境",nav_reviews:"评价",sp_tag:"环境与食客",sp_title:"一块热石，<em>大家围坐</em>",sp_sub:"Cống Quỳnh 170 号店内实拍，由食客和 BON 拍摄。",slot_space:"店内环境照片",slot_guest:"食客照片",
+ rv_tag:"五星好评",rv_title:"食客怎么<em>评价 BON</em>",rv_sub:"来自 Google 地图和 Tripadvisor 的真实食客评价。",slot_rv_g:"Google 地图评价截图",slot_rv_t:"Tripadvisor 评价截图",rv_more_g:"在 Google 地图查看",rv_more_t:"在 Tripadvisor 查看",lb_close:"关闭",sp_more:"查看更多照片",vid_sound:"打开声音",vid_play:"播放视频",
  nav_new:"季节限定",nav_steak:"牛排",nav_sauce:"酱汁",nav_menu:"菜单",nav_visit:"地址",
  nd_tag:"季节限定 · 不时不食",nd_sub:"圣诞套餐 — 热石上的牛肉圣诞树",
  nd_desc:"嫩滑牛肉片搭配红、黄、绿彩椒摆成圣诞树，顶端点缀一颗星星。放在滋滋作响的热石板上送到餐桌，配香草黄油、沙拉和面包。",
@@ -633,20 +1065,460 @@ zh:{
  visit_tag:"光临 BON",visit_title:"<em>Cống Quỳnh 街</em>见",lbl_addr:"地址",lbl_hours:"营业时间",val_hours:"每日 10:00 – 凌晨 02:00",
  lbl_phone:"订位电话 / Zalo",lbl_follow:"关注 BON",foot_hours:"每日 10:00 – 凌晨 02:00 营业"
 }};
-const nodes=[...document.querySelectorAll('[data-i18n]')];
-const VI={}; nodes.forEach(n=>VI[n.dataset.i18n]=n.innerHTML); T.vi=VI;
-function setLang(l){
-  if(!T[l]) l='vi';
-  nodes.forEach(n=>{const v=T[l][n.dataset.i18n]; n.innerHTML = v!==undefined ? v : VI[n.dataset.i18n];});
-  document.documentElement.lang=l;
-  document.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
-  try{localStorage.setItem('bon-lang',l)}catch(e){}
-  try{const u=new URL(location.href); if(l==='vi')u.searchParams.delete('lang'); else u.searchParams.set('lang',l); history.replaceState(null,'',u);}catch(e){}
+
+/* ================= Motion primitives ================= */
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+/* Spring described the Apple way: damping ratio (1 = no overshoot) + response (seconds).
+   Always animates from its current value and carries velocity through re-targets, so it can be
+   interrupted and reversed at any moment. */
+class Spring {
+  constructor(value, onUpdate, {damping = 1, response = 0.4, eps = 0.01} = {}) {
+    this.v = value; this.vel = 0; this.target = value; this.onUpdate = onUpdate; this.eps = eps; this.raf = 0;
+    this.config(damping, response);
+  }
+  config(damping, response) { this.k = Math.pow(2 * Math.PI / response, 2); this.c = 4 * Math.PI * damping / response; }
+  to(target, {velocity, damping, response} = {}) {
+    if (damping != null || response != null) this.config(damping ?? 1, response ?? 0.4);
+    if (velocity != null) this.vel = velocity;
+    this.target = target;
+    if (reduceMotion.matches) return this.jump(target);
+    if (!this.raf) { this.last = performance.now(); this.raf = requestAnimationFrame(this.tick); }
+  }
+  jump(value) { this.stop(); this.v = this.target = value; this.vel = 0; this.onUpdate(value); }
+  stop() { if (this.raf) cancelAnimationFrame(this.raf); this.raf = 0; }
+  tick = (now) => {
+    const dt = Math.min((now - this.last) / 1000, 0.064); this.last = now;
+    const n = Math.max(1, Math.ceil(dt / 0.004)), h = dt / n;
+    for (let i = 0; i < n; i++) {
+      const a = -this.k * (this.v - this.target) - this.c * this.vel;
+      this.vel += a * h; this.v += this.vel * h;
+    }
+    if (Math.abs(this.vel) < this.eps * 10 && Math.abs(this.v - this.target) < this.eps) {
+      this.v = this.target; this.vel = 0; this.raf = 0; this.onUpdate(this.v); return;
+    }
+    this.onUpdate(this.v);
+    this.raf = requestAnimationFrame(this.tick);
+  };
 }
-document.querySelectorAll('.langs button').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
-let start=new URLSearchParams(location.search).get('lang');
-if(!start){try{start=localStorage.getItem('bon-lang')}catch(e){}}
-if(!start){const n=(navigator.language||'vi').slice(0,2); start={en:'en',ko:'ko',zh:'zh'}[n]||'vi';}
+/* Where a flick will come to rest (Apple's projection from "Designing Fluid Interfaces") */
+const project = (v, rate = 0.998) => (v / 1000) * rate / (1 - rate);
+/* Soft boundary: the further past the edge, the less it follows */
+const rubberband = (over, dim, c = 0.55) => (over * dim * c) / (dim + c * Math.abs(over));
+/* Velocity from the last ~100ms of pointer samples */
+function tracker() {
+  let s = [];
+  return {
+    reset(x) { s = [{x, t: performance.now()}]; },
+    add(x) { const t = performance.now(); s.push({x, t}); while (s.length > 2 && t - s[0].t > 100) s.shift(); },
+    velocity() { if (s.length < 2) return 0; const a = s[0], b = s[s.length - 1], dt = (b.t - a.t) / 1000;
+      if (dt <= 0 || performance.now() - b.t > 80) return 0; return (b.x - a.x) / dt; }
+  };
+}
+const nearest = (arr, x) => arr.reduce((bi, v, i) => Math.abs(v - x) < Math.abs(arr[bi] - x) ? i : bi, 0);
+
+/* ================= Language ================= */
+const nodes = [...document.querySelectorAll('[data-i18n]')];
+const VI = {}; nodes.forEach(n => VI[n.dataset.i18n] = n.innerHTML);
+const ariaNodes = [...document.querySelectorAll('[data-i18n-aria]')];
+const VI_ARIA = {}; ariaNodes.forEach(n => VI_ARIA[n.dataset.i18nAria] = n.getAttribute('aria-label'));
+T.vi = Object.assign({}, VI, VI_ARIA);
+const langBtn = document.querySelector('.lang-btn'), langMenu = document.getElementById('lang-menu');
+const langItems = [...langMenu.querySelectorAll('button')];
+const onLangChange = [];
+function setLang(l) {
+  if (!T[l]) l = 'vi';
+  nodes.forEach(n => { const v = T[l][n.dataset.i18n]; n.innerHTML = v !== undefined ? v : VI[n.dataset.i18n]; });
+  ariaNodes.forEach(n => { const k = n.dataset.i18nAria; n.setAttribute('aria-label', T[l][k] ?? VI_ARIA[k]); });
+  document.documentElement.lang = l;
+  langItems.forEach(b => b.setAttribute('aria-checked', b.dataset.lang === l));
+  const cur = langItems.find(b => b.dataset.lang === l);
+  document.getElementById('lang-flag').innerHTML = cur.querySelector('.flag').innerHTML;
+  document.getElementById('lang-code').textContent = l.toUpperCase();
+  try { localStorage.setItem('bon-lang', l); } catch (e) {}
+  try { const u = new URL(location.href); if (l === 'vi') u.searchParams.delete('lang'); else u.searchParams.set('lang', l); history.replaceState(null, '', u); } catch (e) {}
+  onLangChange.forEach(f => f());
+}
+/* Popover grows out of its trigger and can be reversed mid-way */
+const menuSpring = new Spring(0, p => {
+  langMenu.style.opacity = Math.min(1, Math.max(0, p));
+  langMenu.style.transform = `scale(${0.9 + 0.1 * p})`;
+  langMenu.style.visibility = p < 0.01 && menuSpring.target === 0 ? 'hidden' : 'visible';
+}, {eps: 0.002});
+function openMenu(open) {
+  langBtn.setAttribute('aria-expanded', open);
+  langMenu.style.visibility = 'visible';
+  menuSpring.to(open ? 1 : 0, {damping: 1, response: open ? 0.3 : 0.22});
+}
+langBtn.addEventListener('click', e => { e.stopPropagation(); openMenu(langBtn.getAttribute('aria-expanded') !== 'true'); });
+langItems.forEach(b => b.addEventListener('click', () => { setLang(b.dataset.lang); openMenu(false); langBtn.focus(); }));
+document.addEventListener('click', e => { if (!langMenu.contains(e.target) && langBtn.getAttribute('aria-expanded') === 'true') openMenu(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && langBtn.getAttribute('aria-expanded') === 'true') { openMenu(false); langBtn.focus(); } });
+
+/* ================= Header + wayfinding ================= */
+const header = document.querySelector('header');
+const heroEl = document.getElementById('new');
+const setHdr = () => document.documentElement.style.setProperty('--hdr', header.offsetHeight + 'px');
+const onScroll = () => {
+  const overHero = scrollY < heroEl.offsetHeight - header.offsetHeight - 8;
+  header.classList.toggle('on-hero', overHero);
+  header.classList.toggle('scrolled', scrollY > 4 && !overHero);
+};
+addEventListener('resize', () => { setHdr(); onScroll(); }); setHdr();
+addEventListener('scroll', onScroll, {passive: true}); onScroll();
+const navLinks = [...document.querySelectorAll('.links a, .subnav a')];
+const secIO = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  navLinks.forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + e.target.id));
+  const active = document.querySelector('.subnav a[aria-current=true]');
+  if (active && getComputedStyle(document.querySelector('.subnav')).display !== 'none') {
+    const ul = active.parentElement.parentElement; ul.scrollTo({left: active.offsetLeft - 16, behavior: reduceMotion.matches ? 'auto' : 'smooth'});
+  }
+}), {rootMargin: '-45% 0px -50% 0px'});
+['new', 'space', 'reviews', 'steak', 'sauce', 'menu', 'visit'].forEach(id => secIO.observe(document.getElementById(id)));
+
+/* Reveal */
+const rvIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rvIO.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el => rvIO.observe(el));
+
+/* ================= Segmented size control ================= */
+function initSeg(seg) {
+  const btns = [...seg.querySelectorAll('button')], ind = seg.querySelector('.seg-ind');
+  let i = Math.max(0, btns.findIndex(b => b.getAttribute('aria-pressed') === 'true')), w = 0;
+  const sp = new Spring(0, x => ind.style.transform = `translateX(${x}px)`, {eps: 0.2});
+  const layout = () => { w = btns[0].offsetWidth; ind.style.width = w + 'px'; sp.jump(i * w); };
+  btns.forEach((b, j) => b.addEventListener('click', () => {
+    if (seg.dataset.suppress) return;
+    i = j; btns.forEach((x, k) => x.setAttribute('aria-pressed', k === j));
+    sp.to(j * w, {damping: 1, response: 0.3});
+  }));
+  addEventListener('resize', layout); layout();
+}
+document.querySelectorAll('.seg').forEach(initSeg);
+
+/* ================= Carousels (steak + reviews): 1:1 drag, momentum, rubber-band, interruptible ================= */
+function makeCarousel(vp, foot) {
+  const track = vp.querySelector('.car-track');
+  const prev = foot.querySelector('.car-prev'), next = foot.querySelector('.car-next'), dotsEl = foot.querySelector('.dots');
+  let cards = [], dots = [], snaps = [0], min = 0, idx = 0, justDragged = false;
+  const render = x => {
+    track.style.transform = `translate3d(${x}px,0,0)`;
+    idx = nearest(snaps, x);
+    if (cards.length) {
+      const ci = nearest(cards.map(c => -(c.offsetLeft - cards[0].offsetLeft)), x);
+      dots.forEach((d, k) => d.classList.toggle('on', k === ci));
+    }
+    prev.disabled = x > -2; next.disabled = x < min + 2;
+  };
+  const sp = new Spring(0, render, {eps: 0.3});
+  function layout() {
+    cards = [...track.children].filter(c => c.offsetParent !== null);
+    if (dots.length !== cards.length) { dotsEl.innerHTML = ''; cards.forEach(() => dotsEl.appendChild(document.createElement('i'))); dots = [...dotsEl.children]; }
+    if (!cards.length) return;
+    const cs = getComputedStyle(vp), inner = vp.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    const last = cards[cards.length - 1];
+    min = Math.min(0, -(last.offsetLeft + last.offsetWidth - cards[0].offsetLeft - inner));
+    snaps = [...new Set(cards.map(c => Math.max(min, -(c.offsetLeft - cards[0].offsetLeft))).map(Math.round))];
+    sp.jump(snaps[Math.min(idx, snaps.length - 1)]);
+  }
+  const clampRB = raw => raw > 0 ? rubberband(raw, vp.clientWidth) : raw < min ? min - rubberband(min - raw, vp.clientWidth) : raw;
+  const settle = (v = 0) => {
+    const target = snaps[nearest(snaps, sp.v + project(v))];
+    sp.to(target, {velocity: v, damping: Math.abs(v) > 400 ? 0.85 : 1, response: 0.42});
+  };
+  const go = d => { const i = Math.max(0, Math.min(snaps.length - 1, nearest(snaps, sp.target) + d)); sp.to(snaps[i], {damping: 1, response: 0.45}); };
+  prev.addEventListener('click', () => go(-1)); next.addEventListener('click', () => go(1));
+  vp.addEventListener('keydown', e => { if (e.target !== vp) return; if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } });
+
+  // Pointer: decide direction after ~10px, then track 1:1 from where it was grabbed
+  const tr = tracker(); let st = null;
+  vp.addEventListener('pointerdown', e => {
+    if (e.button !== 0) return;
+    sp.stop();                       // grab it mid-flight: start from the presentation value
+    st = {id: e.pointerId, x0: e.clientX, y0: e.clientY, base: sp.v, mode: null};
+    tr.reset(e.clientX);
+  });
+  vp.addEventListener('pointermove', e => {
+    if (!st || e.pointerId !== st.id) return;
+    const dx = e.clientX - st.x0, dy = e.clientY - st.y0;
+    if (!st.mode) {
+      if (Math.hypot(dx, dy) < 10) return;
+      st.mode = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y';
+      if (st.mode === 'y') { settle(0); return; }
+      st.x0 = e.clientX; vp.setPointerCapture(e.pointerId); vp.classList.add('dragging');
+      justDragged = true;
+    }
+    if (st.mode !== 'x') return;
+    sp.jump(clampRB(st.base + (e.clientX - st.x0))); tr.add(e.clientX);
+  });
+  const end = e => {
+    if (!st || e.pointerId !== st.id) return;
+    const wasDrag = st.mode === 'x'; st = null; vp.classList.remove('dragging');
+    if (wasDrag) { settle(tr.velocity()); setTimeout(() => justDragged = false, 0); }   // hand the finger's velocity to the spring
+    else if (!sp.raf && !snaps.includes(Math.round(sp.v))) settle(0);
+  };
+  vp.addEventListener('pointerup', end); vp.addEventListener('pointercancel', end);
+  // A drag is not a tap: swallow the click that follows it
+  vp.addEventListener('click', e => { if (justDragged) { e.stopPropagation(); e.preventDefault(); justDragged = false; } }, true);
+
+  // Trackpad horizontal swipe
+  let wheelT = 0, wheelRaw = null;
+  vp.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+    e.preventDefault(); sp.stop();
+    if (wheelRaw === null) wheelRaw = sp.v;
+    wheelRaw = Math.max(min - 200, Math.min(200, wheelRaw - e.deltaX));
+    sp.jump(clampRB(wheelRaw));
+    clearTimeout(wheelT); wheelT = setTimeout(() => { wheelRaw = null; settle(0); }, 120);
+  }, {passive: false});
+
+  addEventListener('resize', layout); addEventListener('load', layout); layout();
+  return {layout};
+}
+const steakCar = makeCarousel(document.getElementById('car'), document.querySelector('#steak .car-foot'));
+const reviewCar = makeCarousel(document.getElementById('rv-car'), document.querySelector('#reviews .car-foot'));
+
+/* ================= Photo slots: real file or empty slot ================= */
+(function () {
+  const live = /(^|\.)bonsteak\.(com|vn)$/.test(location.hostname);
+  const groups = [['#space', '.ph:not(.vid)']];
+  groups.forEach(([sec, sel]) => {
+    const secEl = document.querySelector(sec), items = [...secEl.querySelectorAll(sel)];
+    let pending = items.length, found = 0;
+    items.forEach(fig => {
+      const src = fig.querySelector('img').getAttribute('src'), probe = new Image();
+      const done = ok => {
+        fig.classList.toggle('missing', !ok);
+        if (ok) found++; else if (live) fig.hidden = true;     // on the real site an empty slot simply disappears
+        if (--pending === 0) {
+          if (live && !found) { secEl.hidden = true; document.querySelectorAll(`a[href="${sec}"]`).forEach(a => a.parentElement.hidden = true); }
+          reviewCar.layout();
+        }
+      };
+      probe.onload = () => done(true); probe.onerror = () => done(false); probe.src = src;
+    });
+  });
+  document.querySelectorAll('[data-optional-link]').forEach(a => { if (!a.getAttribute('href')) a.hidden = true; });
+})();
+
+/* ================= Videos: play muted while on screen, sound on request ================= */
+document.querySelectorAll('.vid').forEach(fig => {
+  const v = fig.querySelector('video'), snd = fig.querySelector('.snd'), play = fig.querySelector('.play');
+  let wantPlay = !reduceMotion.matches;            // reduced motion: no autoplay, show a play button
+  if (!wantPlay) { v.removeAttribute('autoplay'); v.pause(); }
+  const sync = () => fig.classList.toggle('paused', v.paused);
+  v.addEventListener('play', sync); v.addEventListener('pause', sync); sync();
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting && wantPlay) v.play().catch(sync); else v.pause();
+  }), {threshold: 0.25});
+  io.observe(fig);
+  play.addEventListener('click', () => { wantPlay = true; v.play().catch(sync); });
+  snd.addEventListener('click', () => {
+    v.muted = !v.muted; snd.setAttribute('aria-pressed', !v.muted);
+    if (!v.muted) { wantPlay = true; v.play().catch(sync); }
+  });
+  v.addEventListener('click', () => { if (v.paused) { wantPlay = true; v.play().catch(sync); } else { wantPlay = false; v.pause(); } });
+});
+
+/* ================= Lightbox ================= */
+(function () {
+  const lb = document.getElementById('lb'), scrim = lb.querySelector('.lb-scrim'), img = lb.querySelector('.lb-img'), ui = lb.querySelector('.lb-ui');
+  const count = lb.querySelector('.lb-count'), closeBtn = lb.querySelector('.lb-close');
+  let list = [], i = 0, from = null, box = null, opener = null, closing = false;
+  const st = {p: 0, x: 0, y: 0};
+  const draw = () => {
+    if (!box) return;
+    const p = st.p, f = from || box;
+    const s0 = f.width / box.width;
+    const tx = (f.left + f.width / 2 - (box.left + box.width / 2)) * (1 - p) + st.x;
+    const ty = (f.top + f.height / 2 - (box.top + box.height / 2)) * (1 - p) + st.y;
+    const dragShrink = 1 - Math.min(0.25, Math.abs(st.y) / innerHeight * 0.5);
+    img.style.transform = `translate3d(${tx}px,${ty}px,0) scale(${(s0 + (1 - s0) * p) * dragShrink})`;
+    const fade = Math.max(0, 1 - Math.abs(st.y) / (innerHeight * 0.6));
+    scrim.style.opacity = 0.92 * Math.min(1, Math.max(0, p)) * fade;
+    ui.style.opacity = Math.min(1, Math.max(0, p)) * fade;
+  };
+  const sp = new Spring(0, v => { st.p = v; draw(); if (closing && v <= 0.002) finish(); }, {eps: 0.002});
+  const sx = new Spring(0, v => { st.x = v; draw(); }, {eps: 0.3});
+  const sy = new Spring(0, v => { st.y = v; draw(); }, {eps: 0.3});
+  function fit(nw, nh) {
+    const pad = innerWidth < 820 ? 12 : 72, maxW = innerWidth - pad * 2, maxH = innerHeight - 140;
+    const r = Math.min(maxW / nw, maxH / nh, 1.6), w = nw * r, h = nh * r;
+    return {left: (innerWidth - w) / 2, top: (innerHeight - h) / 2, width: w, height: h};
+  }
+  function place(src, alt) {
+    img.src = src; img.alt = alt || '';
+    const t = list[i].querySelector('img');
+    box = fit(t.naturalWidth || +t.getAttribute('width') || 1200, t.naturalHeight || +t.getAttribute('height') || 900);
+    Object.assign(img.style, {left: box.left + 'px', top: box.top + 'px', width: box.width + 'px', height: box.height + 'px'});
+    count.textContent = list.length > 1 ? `${i + 1} / ${list.length}` : '';
+  }
+  function open(fig, originEl) {
+    const group = fig.closest('[data-group]');
+    list = [...group.querySelectorAll('figure:not(.missing):not([hidden]):not(.vid)')];
+    i = list.indexOf(fig); if (i < 0) return;
+    opener = originEl || fig; from = (originEl || fig).getBoundingClientRect();
+    lb.hidden = false; lb.classList.add('open'); document.documentElement.style.overflow = 'hidden';
+    sx.jump(0); sy.jump(0);
+    const t = fig.querySelector('img'); place(t.currentSrc || t.src, t.alt);
+    closing = false; sp.jump(0); sp.to(1, {damping: 1, response: 0.38});
+    closeBtn.focus({preventScroll: true});
+  }
+  function close() {
+    const back = opener && opener.offsetParent ? opener : opener && opener.classList.contains('extra') ? opener.parentElement.querySelector('.more-tile') : null;
+    from = back ? back.getBoundingClientRect() : null;   // fly back to where it came from
+    closing = true;
+    sp.to(0, {damping: 1, response: 0.32}); sx.to(0, {damping: 1, response: 0.32}); sy.to(0, {damping: 1, response: 0.32});
+  }
+  function finish() {
+    if (!lb.classList.contains('open')) return;
+    closing = false; lb.classList.remove('open'); lb.hidden = true; document.documentElement.style.overflow = '';
+    if (opener) opener.focus?.({preventScroll: true});
+  }
+  function step(d, v = 0) {
+    if (list.length < 2) return sx.to(0, {velocity: v, damping: 1, response: 0.3});
+    const ni = (i + d + list.length) % list.length, W = innerWidth;
+    sx.to(-d * W, {velocity: v, damping: 1, response: 0.28});
+    const swap = () => {
+      if (Math.abs(st.x + d * W) > 40 && sx.raf) return requestAnimationFrame(swap);
+      i = ni; opener = list[i]; const t = list[i].querySelector('img'); place(t.currentSrc || t.src, t.alt);
+      sx.jump(d * W); sx.to(0, {damping: 1, response: 0.32});
+    };
+    requestAnimationFrame(swap);
+  }
+  document.querySelectorAll('[data-group] figure:not(.vid)').forEach(fig => {
+    fig.tabIndex = 0;
+    fig.addEventListener('click', e => {
+      if (fig.classList.contains('missing')) return;
+      const extra = fig.classList.contains('more-tile') && e.target.closest('.more-chip') && fig.parentElement.querySelector('.extra:not([hidden])');
+      open(extra || fig, extra ? fig : null);
+    });
+    fig.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && !fig.classList.contains('missing')) { e.preventDefault(); open(fig); } });
+  });
+  closeBtn.addEventListener('click', close);
+  lb.querySelector('.lb-prev').addEventListener('click', () => step(-1));
+  lb.querySelector('.lb-next').addEventListener('click', () => step(1));
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1);
+  });
+  // Drag: down to dismiss, sideways to change photo
+  const tx = tracker(), ty = tracker(); let g = null;
+  lb.addEventListener('pointerdown', e => {
+    if (e.target.closest('button')) return;
+    sx.stop(); sy.stop();
+    g = {id: e.pointerId, x0: e.clientX, y0: e.clientY, bx: st.x, by: st.y, mode: null, moved: false};
+    tx.reset(e.clientX); ty.reset(e.clientY); lb.setPointerCapture(e.pointerId);
+  });
+  lb.addEventListener('pointermove', e => {
+    if (!g || e.pointerId !== g.id) return;
+    const dx = e.clientX - g.x0, dy = e.clientY - g.y0;
+    if (!g.mode) { if (Math.hypot(dx, dy) < 10) return; g.mode = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y'; g.x0 = e.clientX; g.y0 = e.clientY; }
+    g.moved = true; tx.add(e.clientX); ty.add(e.clientY);
+    if (g.mode === 'x') { const raw = g.bx + e.clientX - g.x0; sx.jump(list.length > 1 ? raw : rubberband(raw, innerWidth)); }
+    else sy.jump(g.by + e.clientY - g.y0);
+  });
+  const up = e => {
+    if (!g || e.pointerId !== g.id) return;
+    const m = g.mode, moved = g.moved; g = null;
+    if (m === 'y') {
+      const v = ty.velocity();
+      if (Math.abs(st.y + project(v, 0.99)) > 140) close(); else sy.to(0, {velocity: v, damping: 0.85, response: 0.32});
+    } else if (m === 'x') {
+      const v = tx.velocity(), proj = st.x + project(v, 0.99);
+      if (proj < -innerWidth / 4) step(1, v); else if (proj > innerWidth / 4) step(-1, v); else sx.to(0, {velocity: v, damping: 0.85, response: 0.3});
+    } else if (!moved && !e.target.closest('.lb-img')) close();      // tap outside the photo closes
+  };
+  lb.addEventListener('pointerup', up); lb.addEventListener('pointercancel', up);
+  addEventListener('resize', () => { if (lb.classList.contains('open')) { const t = list[i].querySelector('img'); place(img.src, t.alt); draw(); } });
+})();
+
+/* ================= Doneness slider ================= */
+(function () {
+  const COLORS = ['#8e0f2a', '#b3172b', '#c8402f', '#b8613e', '#8a5a3c', '#5a3a26'];
+  const root = document.getElementById('dn'), knob = root.querySelector('.dn-knob');
+  const ticks = [...document.querySelectorAll('.dn-ticks li')], done = document.querySelector('.done');
+  const en = document.getElementById('dn-en'), local = document.getElementById('dn-local');
+  let W = 0, stop = 2, lastStop = 2;
+  const hex = h => [1, 3, 5].map(i => parseInt(h.substr(i, 2), 16));
+  const mix = (a, b, t) => { const A = hex(a), B = hex(b); return `rgb(${A.map((v, i) => Math.round(v + (B[i] - v) * t)).join(',')})`; };
+  const pos = i => i * W / 5;
+  function show(i) {
+    ticks.forEach((t, k) => t.classList.toggle('on', k === i));
+    en.textContent = ticks[i].querySelector('b').textContent;
+    local.textContent = ticks[i].querySelector('span').textContent;
+    knob.setAttribute('aria-valuenow', i + 1);
+    knob.setAttribute('aria-valuetext', `${en.textContent} — ${local.textContent}`);
+  }
+  const render = x => {
+    knob.style.transform = `translate3d(${x}px,0,0)`;
+    const f = Math.max(0, Math.min(5, W ? x / (W / 5) : stop)), i = Math.floor(Math.min(f, 4.999));
+    done.style.setProperty('--dc', mix(COLORS[i], COLORS[Math.min(5, i + 1)], f - i)); // colour follows the finger continuously
+    const s = Math.round(f);
+    if (s !== lastStop) { lastStop = s; show(s); if (st && navigator.vibrate) try { navigator.vibrate(6); } catch (e) {} }
+  };
+  const sp = new Spring(0, render, {eps: 0.2});
+  const layout = () => { W = root.clientWidth; sp.jump(pos(stop)); };
+  const commit = (i, v = 0) => { stop = Math.max(0, Math.min(5, i)); sp.to(pos(stop), {velocity: v, damping: Math.abs(v) > 300 ? 0.8 : 1, response: 0.3}); };
+  const tr = tracker(); let st = null;
+  root.addEventListener('pointerdown', e => {
+    if (e.button !== 0) return;
+    e.preventDefault(); sp.stop(); root.setPointerCapture(e.pointerId); root.classList.add('dragging');
+    const left = root.getBoundingClientRect().left;
+    const onKnob = e.target === knob;
+    // On the knob: keep the offset where it was grabbed. On the track: glide to the tapped stop,
+    // and if the finger then moves, pick the knob up under the finger.
+    st = {id: e.pointerId, left, x0: e.clientX, follow: onKnob, grab: onKnob ? (e.clientX - left) - sp.v : 0};
+    if (!onKnob) commit(nearest([0, 1, 2, 3, 4, 5].map(pos), e.clientX - left));
+    tr.reset(e.clientX); knob.focus({preventScroll: true});
+  });
+  root.addEventListener('pointermove', e => {
+    if (!st || e.pointerId !== st.id) return;
+    if (!st.follow) { if (Math.abs(e.clientX - st.x0) < 6) return; st.follow = true; sp.stop(); }
+    const raw = e.clientX - st.left - st.grab;
+    const x = raw < 0 ? -rubberband(-raw, W, 0.35) : raw > W ? W + rubberband(raw - W, W, 0.35) : raw;
+    sp.jump(x); tr.add(e.clientX);
+  });
+  const end = e => {
+    if (!st || e.pointerId !== st.id) return;
+    const v = st.follow ? tr.velocity() : 0; st = null; root.classList.remove('dragging');
+    commit(nearest([0, 1, 2, 3, 4, 5].map(pos), sp.v + project(v, 0.99)), v);
+  };
+  root.addEventListener('pointerup', end); root.addEventListener('pointercancel', end);
+  ticks.forEach((t, i) => t.addEventListener('click', () => commit(i)));
+  knob.addEventListener('keydown', e => {
+    const m = {ArrowLeft: -1, ArrowDown: -1, ArrowRight: 1, ArrowUp: 1}[e.key];
+    if (m) { e.preventDefault(); commit(stop + m); }
+    if (e.key === 'Home') { e.preventDefault(); commit(0); }
+    if (e.key === 'End') { e.preventDefault(); commit(5); }
+  });
+  onLangChange.push(() => show(lastStop));
+  addEventListener('resize', layout); layout(); show(stop);
+})();
+
+/* ================= USD reference prices =================
+   Đổi tỉ giá ở đây khi cần (1 USD = bao nhiêu đồng) và ngày lấy tỉ giá. */
+const USD_RATE = 26124, USD_RATE_DATE = '03/12/2026';
+const USD_NOTE = {
+  vi: r => `Giá USD chỉ để tham khảo, quy đổi theo tỉ giá 1 USD ≈ ${r.toLocaleString('vi-VN')}đ (${USD_RATE_DATE}).`,
+  en: r => `USD prices are for reference only, at 1 USD ≈ ${r.toLocaleString('en-US')} VND (${USD_RATE_DATE}).`,
+  ko: r => `USD 가격은 참고용이며 1 USD ≈ ${r.toLocaleString('en-US')}동 기준입니다 (${USD_RATE_DATE}).`,
+  zh: r => `美元价格仅供参考，按 1 美元 ≈ ${r.toLocaleString('en-US')} 越南盾换算（${USD_RATE_DATE}）。`
+};
+function renderUSD() {
+  document.querySelectorAll('.usd[data-vnd]').forEach(el => {
+    const v = +el.dataset.vnd / USD_RATE;
+    el.textContent = '≈ $' + (v < 10 ? v.toFixed(1) : Math.round(v)).toString();
+  });
+  const l = document.documentElement.lang, f = USD_NOTE[l] || USD_NOTE.vi;
+  document.querySelectorAll('.usd-note').forEach(el => el.textContent = f(USD_RATE));
+}
+onLangChange.push(renderUSD);
+
+/* ================= Start ================= */
+let start = new URLSearchParams(location.search).get('lang');
+if (!start) { try { start = localStorage.getItem('bon-lang'); } catch (e) {} }
+if (!start) { const n = (navigator.language || 'vi').slice(0, 2); start = {en: 'en', ko: 'ko', zh: 'zh'}[n] || 'vi'; }
 setLang(start);
 </script>
 </body>
